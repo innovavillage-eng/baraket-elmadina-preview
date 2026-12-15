@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" fill="none" stroke="#0F4E21" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><defs><pattern id="hx" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v6" stroke="#0F4E21" stroke-width="1"/></pattern></defs>
+<path d="M150 20l70 26v48c0 46-30 74-70 92-40-18-70-46-70-92V46z"/>
+<path d="M150 20l70 26v48c0 46-30 74-70 92z" fill="url(#hx)" opacity=".45"/>
+<path d="M118 104l22 22 44-48"/>
+<path d="M40 150h50M40 162h40M40 174h46M214 150h46M224 162h36M218 174h42"/>
+</svg>
