@@ -1,4 +1,9 @@
-# Baraket El Madina website preview
+# Baraket El Madina website previews
 
-Static preview of the new Baraket El Madina farm website, prepared by Innova Village for review.
-Sample data and temporary photos only. The order form in this preview does not send anything. Source code is kept in a private repository.
+Static design previews built by Innova Village. Each option is a separate folder:
+
+- option-1: the earlier design with its original colours
+- option-2: luxury white
+- option-3: royal green and gold
+
+Sample data and temporary stock photos only. Source code lives in the private repository baraket-elmadina-website.
