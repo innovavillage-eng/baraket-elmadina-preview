@@ -267,7 +267,7 @@ footer small{display:block;margin-top:40px;color:#8FB79A;font-size:12px}
 </footer>
 
 <button class="tkb" id="tkb" type="button" aria-pressed="false"><span class="bars"><i></i><i></i><i></i></span>تكبيرات العيد</button>
-<div class="toast" id="toast" role="status">زر التكبيرات يظهر في موسم العيد فقط ولا يعمل الصوت إلا عندما يضغط عليه الزائر.</div>
+<div class="toast" id="toast" role="status"></div>
 
 <script>
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -280,7 +280,7 @@ const names=['المحرم','صفر','ربيع الأول','ربيع الآخر'
 const M=document.getElementById('months');names.forEach(n=>{const d=document.createElement('div');d.className='m';d.textContent=n;M.appendChild(d);});
 function mode(m){document.querySelectorAll('.toggle button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===m));[...M.children].forEach((d,i)=>{d.className='m';if(m==='year')d.classList.add(i===11?'closed':'on');else if(i===11)d.classList.add('eid');});document.getElementById('dYear').classList.toggle('dim',m!=='year');document.getElementById('dEid').classList.toggle('dim',m!=='eid');}
 document.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>mode(b.dataset.mode));mode('year');
-const tkb=document.getElementById('tkb'),toast=document.getElementById('toast');tkb.onclick=()=>{const on=!tkb.classList.contains('on');tkb.classList.toggle('on',on);tkb.setAttribute('aria-pressed',on);toast.classList.toggle('show',on);};
 </script>
+<script src="../takbir.js"></script>
 </body>
 </html>

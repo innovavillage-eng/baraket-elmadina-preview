@@ -176,7 +176,7 @@ footer small{display:block;margin-top:50px;color:#8FB79A;font-size:12px}
       <article class="ticket">
         <div class="top"><div><span class="kind">برقي ورحماني وبلدي</span><h3>خروف</h3></div><svg><use href="#gi-sheep"/></svg></div>
         <div class="perf"></div>
-        <div class="bot"><ul><li>فخدة سليمة وكتف سليم</li><li>الباقي كيلوهات مجهزة</li><li>استلام ليلة العيد أو قبلها</li></ul><a class="btn" href="https://wa.me/201004109043">احجز التذكرة</a></div>
+        <div class="bot"><ul><li>فخذ سليم وكتف سليم</li><li>الباقي كيلوهات مجهزة</li><li>استلام ليلة العيد أو قبلها</li></ul><a class="btn" href="https://wa.me/201004109043">احجز التذكرة</a></div>
       </article>
     </div>
   </div>
@@ -235,7 +235,7 @@ footer small{display:block;margin-top:50px;color:#8FB79A;font-size:12px}
 </footer>
 
 <button class="tkb" id="tkb" type="button" aria-pressed="false"><span class="bars"><i></i><i></i><i></i></span>تكبيرات العيد</button>
-<div class="toast" id="toast" role="status">زر التكبيرات يظهر في موسم العيد فقط ولا يعمل الصوت إلا عندما يضغط عليه الزائر.</div>
+<div class="toast" id="toast" role="status"></div>
 
 <script>
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -245,7 +245,7 @@ addEventListener('scroll',road,{passive:true});road();
 const eid=new Date('2027-05-16T00:00:00+02:00');
 function tick(){const ms=Math.max(0,eid-new Date());document.getElementById('cd').textContent=Math.floor(ms/864e5);document.getElementById('ch').textContent=Math.floor(ms/36e5)%24;}
 tick();setInterval(tick,60000);
-const tkb=document.getElementById('tkb'),toast=document.getElementById('toast');tkb.onclick=()=>{const on=!tkb.classList.contains('on');tkb.classList.toggle('on',on);tkb.setAttribute('aria-pressed',on);toast.classList.toggle('show',on);};
 </script>
+<script src="../takbir.js"></script>
 </body>
 </html>

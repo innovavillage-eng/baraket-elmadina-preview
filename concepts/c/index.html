@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>مزرعة بركة المدينة الفكرة الثالثة نصفان</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FEE7B3;--gold:#FEBC1D;--paper:#FFF6DF;--ink:#084818;--teal:#107054;--deep:#5A3D00}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;font-family:'IBM Plex Sans Arabic',sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.8}
+h1,h2,h3{font-family:'Alexandria',sans-serif;margin:0;line-height:1.15;font-weight:900}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:4px;font-weight:700;text-decoration:none;cursor:pointer;font:700 16px 'IBM Plex Sans Arabic',sans-serif;border:0;background:var(--ink);color:var(--cream);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header{position:absolute;inset-inline:0;top:0;z-index:20;display:flex;align-items:center;gap:20px;padding:16px clamp(16px,4vw,40px)}
+header img{height:52px;background:#fff;border-radius:6px;padding:3px}
+header nav{margin-inline-start:auto;display:flex;gap:22px;font-weight:600}
+header nav a{text-decoration:none}
+@media(max-width:860px){header nav{display:none}header .btn{margin-inline-start:auto}}
+/* split hero */
+.split{position:relative;display:flex;min-height:100vh}
+.half{flex:1;position:relative;padding:150px clamp(18px,5vw,64px) 60px;display:flex;flex-direction:column;justify-content:flex-end;transition:flex-grow .6s cubic-bezier(.2,.8,.2,1);cursor:pointer;overflow:hidden}
+.half.r{background:var(--cream)}
+.half.l{background:var(--gold)}
+.split[data-open="r"] .r,.split[data-open="l"] .l{flex-grow:1.8}
+.half .lab{font-weight:700;font-size:15px;color:var(--teal)}
+.half.l .lab{color:var(--deep)}
+.half h1{font-size:clamp(44px,6.4vw,96px);margin:8px 0 14px}
+.half p{max-width:420px;margin:0 0 18px}
+.half ul{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:6px;max-height:0;opacity:0;overflow:hidden;transition:max-height .5s,opacity .4s}
+.split[data-open="r"] .r ul,.split[data-open="l"] .l ul{max-height:200px;opacity:1}
+.half li{display:flex;gap:10px;align-items:center;font-weight:600}
+.half li:before{content:'';width:10px;height:10px;background:var(--ink);border-radius:2px;flex:none}
+.half .hint{font-size:13px;opacity:.7;margin-top:12px}
+.half .ghostword{position:absolute;top:110px;font-family:'Alexandria';font-weight:900;font-size:clamp(120px,18vw,260px);line-height:1;opacity:.13;pointer-events:none;white-space:nowrap}
+.half.r .ghostword{right:-20px}.half.l .ghostword{left:-20px}
+.disc{position:absolute;z-index:5;top:30%;left:50%;width:min(28vw,320px);aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none;transition:left .6s cubic-bezier(.2,.8,.2,1)}
+.split[data-open="r"] .disc{left:35.7%}.split[data-open="l"] .disc{left:64.3%}
+.disc video{position:absolute;inset:13%;width:74%;height:74%;object-fit:cover;border-radius:50%;border:6px solid var(--paper)}
+.disc svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:860px){
+ .split{flex-direction:column;min-height:auto}
+ .half{padding:120px 18px 40px;min-height:auto}
+ .half.r{padding-bottom:140px}
+ .half.l{padding-top:140px}
+ .split[data-open] .half{flex-grow:1}
+ .half ul{max-height:none;opacity:1}
+ .disc{position:relative;order:1;width:220px;top:auto;left:auto!important;transform:none;margin:-110px auto}
+ .half.r{order:0}.half.l{order:2}.half .hint{display:none}
+ .half .ghostword{top:70px}
+}
+/* order builder */
+.builder{padding:110px 0}
+.bgrid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start}
+@media(max-width:900px){.bgrid{grid-template-columns:1fr}}
+.builder h2{font-size:clamp(36px,5vw,64px);margin-bottom:10px}
+.builder .lead{color:#3E5A44;margin:0 0 30px;max-width:520px}
+.q{margin-bottom:26px}
+.q h3{font-size:19px;margin-bottom:12px;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:4px;padding:10px 16px;font:600 15px 'IBM Plex Sans Arabic';cursor:pointer;transition:background .2s,color .2s}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
+.chip.gold[aria-pressed="true"]{background:var(--gold);color:var(--ink)}
+.receipt{position:sticky;top:24px;background:var(--gold);border-radius:6px;padding:26px 24px 30px;--n:14px;-webkit-mask:radial-gradient(circle at 50% 100%,transparent 7px,#000 7.5px) 0 100%/var(--n) 14px repeat-x,linear-gradient(#000,#000) 0 0/100% calc(100% - 13px) no-repeat;mask:radial-gradient(circle at 50% 100%,transparent 7px,#000 7.5px) 0 100%/var(--n) 14px repeat-x,linear-gradient(#000,#000) 0 0/100% calc(100% - 13px) no-repeat}
+.receipt h3{font-size:26px;margin-bottom:4px}
+.receipt small{display:block;color:var(--deep);margin-bottom:16px}
+.rows{border-top:2px dashed var(--ink);padding-top:12px;display:grid;gap:8px;min-height:120px}
+.row{display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.row span:first-child{opacity:.7;font-weight:500}
+.receipt .btn{width:100%;margin-top:20px}
+.empty{opacity:.7}
+/* videos */
+.reel{background:var(--ink);color:var(--cream);padding:100px 0}
+.reel h2{font-size:clamp(36px,5vw,64px);color:var(--gold)}
+.reel p.lead{color:#CFE3D3;max-width:540px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+@media(max-width:760px){.tiles{grid-template-columns:1fr 1fr}.tiles figure:last-child{display:none}}
+.tiles figure{margin:0;position:relative;aspect-ratio:9/14;border-radius:6px;overflow:hidden;background:#0d3a1b}
+.tiles video{width:100%;height:100%;object-fit:cover;display:block}
+.tiles figcaption{position:absolute;inset-inline:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(4,30,12,.85));font-weight:700}
+/* values */
+.vals{display:grid;grid-template-columns:repeat(3,1fr)}
+@media(max-width:760px){.vals{grid-template-columns:1fr}}
+.val{padding:70px clamp(18px,4vw,48px);min-height:300px;display:flex;flex-direction:column;justify-content:space-between}
+.val:nth-child(1){background:var(--cream)}.val:nth-child(2){background:var(--gold)}.val:nth-child(3){background:var(--paper)}
+.val h3{font-size:clamp(40px,5vw,64px)}
+.val p{margin:0;max-width:300px}
+footer{background:var(--gold);padding:90px 0 40px}
+footer h2{font-size:clamp(44px,7vw,100px)}
+footer .row2{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-top:24px}
+footer small{display:block;margin-top:40px;font-size:12px;color:var(--deep)}
+.tkb{position:fixed;z-index:40;bottom:18px;left:18px;display:flex;align-items:center;gap:10px;background:var(--ink);color:var(--cream);border:0;border-radius:4px;padding:11px 14px;font:700 14px 'IBM Plex Sans Arabic';cursor:pointer;box-shadow:0 6px 18px rgba(8,72,24,.25)}
+.tkb .bars{display:flex;gap:3px;align-items:flex-end;height:18px}.tkb .bars i{width:3px;background:var(--gold);height:6px;border-radius:1px}
+.tkb.on .bars i{animation:eq .9s ease-in-out infinite}.tkb.on .bars i:nth-child(2){animation-delay:.2s}.tkb.on .bars i:nth-child(3){animation-delay:.4s}
+@keyframes eq{50%{height:18px}}
+.toast{position:fixed;z-index:41;bottom:76px;left:18px;max-width:280px;background:var(--paper);border:2px solid var(--ink);border-radius:4px;padding:10px 14px;font-size:14px;display:none}
+.toast.show{display:block}
+.concept{position:fixed;z-index:39;bottom:18px;right:18px;background:var(--ink);color:var(--gold);border-radius:4px;padding:4px 10px;font-size:12px;font-weight:700}
+@media(max-width:700px){.concept{bottom:auto;top:0;right:50%;transform:translateX(50%);border-radius:0 0 4px 4px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<span class="concept">الفكرة الثالثة نصفان</span>
+<header>
+  <img src="../../option-3/images/brand/logo.webp" alt="شعار مزرعة بركة المدينة">
+  <nav aria-label="القائمة"><a href="#build">اطلب</a><a href="#reel">من المزرعة</a><a href="#values">قيمنا</a><a href="#contact">تواصل</a></nav>
+  <a class="btn" href="#build">ابدأ طلبك</a>
+</header>
+
+<section class="split" id="split" data-open="">
+  <div class="half r" data-side="r" tabindex="0" role="button" aria-label="البيع طوال العام">
+    <span class="ghostword" aria-hidden="true">العام</span>
+    <span class="lab">المسار الأول</span>
+    <h1>طوال العام</h1>
+    <p>اختر عجلك أو خروفك من المتاح واستلمه مذبوحًا ومجهزًا كما تحب في أي وقت من السنة.</p>
+    <ul><li>اختيار النوع والوزن</li><li>جزارة وقطعيات وتعبئة</li><li>الكل صدقة إن أردت</li></ul>
+    <div><a class="btn" href="#build" data-track="year">اطلب الآن</a></div>
+    <span class="hint">اضغط على النصف لتراه أكبر</span>
+  </div>
+  <div class="half l" data-side="l" tabindex="0" role="button" aria-label="موسم العيد">
+    <span class="ghostword" aria-hidden="true">العيد</span>
+    <span class="lab">المسار الثاني</span>
+    <h1>موسم العيد</h1>
+    <p>احجز أضحيتك مبكرًا عجلًا كاملًا أو سهمًا مع شركاء أو خروفًا واختر يوم الذبح أو الاستلام.</p>
+    <ul><li>عجل كامل أو أربعة أسهم أو سبعة</li><li>ذبح في المزرعة أو استلام حي</li><li>فخذ سليم وكتف سليم للخروف</li></ul>
+    <div><a class="btn" href="#build" data-track="eid">احجز أضحيتك</a></div>
+    <span class="hint">اضغط على النصف لتراه أكبر</span>
+  </div>
+  <div class="disc" aria-hidden="true">
+    <svg viewBox="0 0 200 200"><defs><path id="c" d="M100 100m-90 0a90 90 0 1 1 180 0a90 90 0 1 1-180 0"/></defs><circle cx="100" cy="100" r="99" fill="#084818"/><text font-family="Alexandria" font-weight="700" font-size="14" fill="#FEBC1D" letter-spacing="1"><textPath href="#c">مزرعة بركة المدينة في العبور و الجودة و الثقة و الأمانة و</textPath></text></svg>
+    <video src="../../option-3/video/calf-tall.mp4" autoplay muted loop playsinline poster="../../option-3/images/stock/px-32493226.webp"></video>
+  </div>
+</section>
+
+<section class="builder" id="build">
+  <div class="wrap bgrid">
+    <div>
+      <h2>جهّز طلبك بنفسك</h2>
+      <p class="lead">اختر ما يناسبك وستظهر الفاتورة المبدئية بجانبك ثم أرسلها لنا على واتساب ونرد عليك بالسعر والموعد.</p>
+      <div class="q" data-k="المسار"><h3>المسار</h3><div class="chips"><button class="chip" data-v="طوال العام">طوال العام</button><button class="chip gold" data-v="موسم العيد">موسم العيد</button></div></div>
+      <div class="q" data-k="النوع"><h3>النوع</h3><div class="chips"><button class="chip" data-v="عجل كامل">عجل كامل</button><button class="chip" data-v="سهم في عجل">سهم في عجل</button><button class="chip" data-v="خروف">خروف</button></div></div>
+      <div class="q" data-k="التجهيز"><h3>التجهيز</h3><div class="chips"><button class="chip" data-v="كيلوهات">كيلوهات</button><button class="chip" data-v="قطعيات">قطعيات</button><button class="chip" data-v="مفروم">مفروم</button><button class="chip" data-v="حي بدون ذبح">حي بدون ذبح</button></div></div>
+      <div class="q" data-k="السقط"><h3>السقط</h3><div class="chips"><button class="chip" data-v="أستلمه">أستلمه</button><button class="chip" data-v="يتبرع به">يتبرع به</button></div></div>
+      <div class="q" data-k="الصدقة" data-multi="1"><h3>إضافات</h3><div class="chips"><button class="chip gold" data-v="الكل صدقة">الكل صدقة</button><button class="chip gold" data-v="ذبح في المزرعة">ذبح في المزرعة</button></div></div>
+    </div>
+    <aside class="receipt" aria-live="polite">
+      <h3>طلبك المبدئي</h3>
+      <small>السعر يرسله فريق المزرعة حسب الوزن المتاح</small>
+      <div class="rows" id="rows"><span class="empty">لم تختر شيئًا بعد.</span></div>
+      <a class="btn" id="send" href="https://wa.me/201004109043" target="_blank" rel="noopener">أرسل الطلب على واتساب</a>
+    </aside>
+  </div>
+</section>
+
+<section class="reel" id="reel">
+  <div class="wrap">
+    <h2>من داخل المزرعة</h2>
+    <p class="lead">لقطات قصيرة تعمل وحدها عند الوصول إليها وتُستبدل بفيديوهات المزرعة الأصلية.</p>
+    <div class="tiles">
+      <figure><video data-src="../../option-3/video/herd-tall.mp4" muted loop playsinline poster="../../option-3/images/stock/px-8438552.webp"></video><figcaption>وقت الغذاء</figcaption></figure>
+      <figure><video data-src="../../option-3/video/flock-tall.mp4" muted loop playsinline poster="../../option-3/images/stock/px-6807141.webp"></video><figcaption>القطيع في المرعى</figcaption></figure>
+      <figure><video data-src="../../option-3/video/calf-tall.mp4" muted loop playsinline poster="../../option-3/images/stock/px-32493226.webp"></video><figcaption>عجل صغير</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="vals" id="values">
+  <div class="val"><h3>الجودة</h3><p>غذاء متوازن ومتابعة بيطرية لكل رأس من أول يوم.</p></div>
+  <div class="val"><h3>الثقة</h3><p>زرنا في العبور واختر أضحيتك بعينك.</p></div>
+  <div class="val"><h3>الأمانة</h3><p>الوزن الحقيقي والسعر واضح قبل الدفع.</p></div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>نلتقي في المزرعة</h2>
+    <div class="row2">
+      <div><p>العبور ونرحب بزيارتك بموعد مسبق</p><p>واتساب <span dir="ltr">01004109043</span> وتليفون <span dir="ltr">01002602285</span></p><p>تقييم جوجل 4.7 من 52 تقييمًا</p></div>
+      <a class="btn" href="https://wa.me/201004109043">احجز موعد زيارة</a>
+    </div>
+    <small>فكرة تصميم من إينوفا فيليج والصور والفيديو مؤقتة من Pexels والتكبيرات تسجيل مؤقت من Internet Archive</small>
+  </div>
+</footer>
+
+<button class="tkb" id="tkb" type="button" aria-pressed="false"><span class="bars"><i></i><i></i><i></i></span>تكبيرات العيد</button>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const split=document.getElementById('split');
+document.querySelectorAll('.half').forEach(h=>{const open=()=>{split.dataset.open=split.dataset.open===h.dataset.side?'':h.dataset.side};h.addEventListener('click',e=>{if(e.target.closest('a'))return;open()});h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})});
+const pick={};
+document.querySelectorAll('.q').forEach(q=>{const k=q.dataset.k,multi=q.dataset.multi;q.querySelectorAll('.chip').forEach(c=>{c.setAttribute('aria-pressed','false');c.type='button';c.addEventListener('click',()=>{if(multi){c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true')}else{q.querySelectorAll('.chip').forEach(o=>o.setAttribute('aria-pressed',o===c&&c.getAttribute('aria-pressed')!=='true'))}const on=[...q.querySelectorAll('.chip[aria-pressed="true"]')].map(o=>o.dataset.v);if(on.length)pick[k]=on.join(' و ');else delete pick[k];draw()})})});
+document.querySelectorAll('[data-track]').forEach(a=>a.addEventListener('click',()=>{const c=document.querySelector('.q[data-k="المسار"] .chip[data-v="'+(a.dataset.track==='eid'?'موسم العيد':'طوال العام')+'"]');if(c&&c.getAttribute('aria-pressed')!=='true')c.click()}));
+function draw(){const rows=document.getElementById('rows');const ks=Object.keys(pick);rows.innerHTML=ks.length?ks.map(k=>`<div class="row"><span>${k}</span><span>${pick[k]}</span></div>`).join(''):'<span class="empty">لم تختر شيئًا بعد.</span>';const msg='طلب جديد من موقع بركة المدينة\n'+ks.map(k=>k+' '+pick[k]).join('\n');document.getElementById('send').href='https://wa.me/201004109043?text='+encodeURIComponent(msg)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{threshold:.4});
+document.querySelectorAll('.tiles video').forEach(v=>io.observe(v));
+</script>
+<script src="../takbir.js"></script>
+</body>
+</html>

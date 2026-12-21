@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>مزرعة بركة المدينة الفكرة الرابعة سجل القطيع</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sage:#ABC8A2;--olive:#1A2417;--mist:#E3EDDF;--line:#3A4A35;--y:#F8E85C}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;font-family:'IBM Plex Sans Arabic',sans-serif;background:var(--olive);color:var(--mist);font-size:17px;line-height:1.85}
+h1,h2,h3{font-family:'Aref Ruqaa',serif;font-weight:700;margin:0;line-height:1.2}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:4px;font:700 16px 'IBM Plex Sans Arabic';text-decoration:none;background:var(--sage);color:var(--olive);border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--mist)}
+.btn.o{background:transparent;color:var(--sage);box-shadow:inset 0 0 0 1.5px var(--sage)}
+.btn:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header{position:absolute;inset-inline:0;top:0;z-index:20;display:flex;align-items:center;gap:20px;padding:18px clamp(16px,4vw,40px)}
+header img{height:52px;background:var(--mist);border-radius:6px;padding:3px}
+header nav{margin-inline-start:auto;display:flex;gap:24px;font-weight:500;color:var(--sage)}
+header nav a{text-decoration:none}
+@media(max-width:860px){header nav{display:none}header .btn{margin-inline-start:auto}}
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:120px 16px 60px;text-align:center}
+#word{width:min(96vw,1200px);height:auto;display:block}
+.hero .sub{max-width:560px;color:var(--sage);font-size:19px;margin:10px auto 26px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.hero .scroll{position:absolute;bottom:22px;font-size:13px;color:var(--sage);opacity:.8}
+.sage{background:var(--sage);color:var(--olive)}
+.grow{padding:110px 0}
+.ggrid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+@media(max-width:900px){.ggrid{grid-template-columns:1fr}}
+.grow h2{font-size:clamp(44px,6vw,84px)}
+.grow .lead{font-size:19px;max-width:520px}
+.steps{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:14px;padding:16px 0;border-top:1.5px solid var(--olive);counter-increment:s}
+.steps li:before{content:counter(s);font-family:'Aref Ruqaa';font-size:40px;line-height:1}
+.steps b{display:block;font-size:18px}
+.phone{justify-self:center;width:min(360px,100%);background:var(--olive);border-radius:28px;padding:14px;box-shadow:0 30px 60px rgba(26,36,23,.35)}
+.screen{background:#0F150D;border-radius:18px;padding:16px 12px 22px;min-height:520px;display:flex;flex-direction:column;gap:12px}
+.chat-h{display:flex;align-items:center;gap:10px;color:var(--mist);padding-bottom:10px;border-bottom:1px solid #2B3827;font-weight:600}
+.chat-h img{width:36px;height:36px;border-radius:50%;object-fit:cover;background:var(--mist)}
+.bub{max-width:86%;background:#243220;color:var(--mist);border-radius:10px;padding:8px 10px;font-size:14px;line-height:1.7;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.bub.in{opacity:1;transform:none}
+.bub img{width:100%;border-radius:6px;display:block;margin-bottom:6px;aspect-ratio:4/3;object-fit:cover}
+.bub.me{align-self:flex-end;background:var(--sage);color:var(--olive)}
+.bub time{display:block;font-size:11px;opacity:.6;text-align:left}
+.note{font-size:13px;opacity:.75;margin-top:10px}
+/* tags */
+.tags{padding:110px 0 120px}
+.tags h2{font-size:clamp(44px,6vw,84px);color:var(--sage)}
+.tags .lead{color:#C7D6C2;max-width:560px}
+.trow{display:flex;gap:22px;overflow-x:auto;padding:40px clamp(16px,4vw,40px) 20px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.tag{flex:0 0 260px;scroll-snap-align:start;background:var(--sage);color:var(--olive);border-radius:120px 120px 10px 10px;padding:26px 20px 20px;position:relative;transition:transform .3s}
+.tag:hover{transform:rotate(-2deg) translateY(-4px)}
+.tag:before{content:'';position:absolute;top:18px;left:50%;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:var(--olive)}
+.tag .no{font-family:'IBM Plex Sans Arabic';font-weight:700;font-size:44px;text-align:center;margin-top:24px;letter-spacing:2px;direction:ltr}
+.tag img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;margin:10px 0}
+.tag dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}
+.tag dt{opacity:.65}.tag dd{margin:0;font-weight:600}
+/* pinned gallery */
+.pin{height:260vh;position:relative}
+.pin .stick{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.pin h2{font-size:clamp(40px,5vw,72px);color:var(--sage);padding:0 clamp(16px,4vw,40px);margin-bottom:24px}
+.strip{display:flex;gap:24px;padding:0 clamp(16px,4vw,40px);will-change:transform}
+.strip figure{flex:0 0 auto;margin:0;width:min(42vw,440px)}
+.strip figure:nth-child(even){margin-top:60px}
+.strip img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;display:block}
+.strip figcaption{font-family:'Aref Ruqaa';font-size:26px;color:var(--sage);margin-top:8px}
+@media(max-width:700px){.strip figure{width:72vw}}
+.film{position:relative;height:90vh;min-height:520px;overflow:hidden}
+.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(26,36,23,.85),rgba(26,36,23,.1) 60%)}
+.film .cap{position:absolute;z-index:2;bottom:60px;inset-inline:0}
+.film h2{font-size:clamp(48px,8vw,120px);color:var(--mist)}
+.film button{margin-top:16px}
+footer{padding:100px 0 40px}
+footer h2{font-size:clamp(56px,9vw,130px)}
+footer .row2{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:30px;margin-top:20px}
+footer small{display:block;margin-top:40px;font-size:12px;opacity:.75}
+.tkb{position:fixed;z-index:40;bottom:18px;left:18px;display:flex;align-items:center;gap:10px;background:var(--sage);color:var(--olive);border:0;border-radius:4px;padding:11px 14px;font:700 14px 'IBM Plex Sans Arabic';cursor:pointer}
+.tkb .bars{display:flex;gap:3px;align-items:flex-end;height:18px}.tkb .bars i{width:3px;background:var(--olive);height:6px;border-radius:1px}
+.tkb.on .bars i{animation:eq .9s ease-in-out infinite}.tkb.on .bars i:nth-child(2){animation-delay:.2s}.tkb.on .bars i:nth-child(3){animation-delay:.4s}
+@keyframes eq{50%{height:18px}}
+.toast{position:fixed;z-index:41;bottom:76px;left:18px;max-width:280px;background:var(--mist);color:var(--olive);border-radius:4px;padding:10px 14px;font-size:14px;display:none}
+.toast.show{display:block}
+.concept{position:fixed;z-index:39;bottom:18px;right:18px;background:var(--mist);color:var(--olive);border-radius:4px;padding:4px 10px;font-size:12px;font-weight:700}
+@media(max-width:700px){.concept{bottom:auto;top:0;right:50%;transform:translateX(50%);border-radius:0 0 4px 4px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<span class="concept">الفكرة الرابعة سجل القطيع</span>
+<section class="hero">
+  <header>
+    <img src="../../option-3/images/brand/logo.webp" alt="شعار مزرعة بركة المدينة">
+    <nav aria-label="القائمة"><a href="#grow">أضحيتك تكبر معك</a><a href="#tags">القطيع</a><a href="#days">يوميات</a><a href="#contact">تواصل</a></nav>
+    <a class="btn" href="#grow">احجز مبكرًا</a>
+  </header>
+  <canvas id="word" width="1200" height="600" role="img" aria-label="كلمة بركة يظهر داخلها فيديو القطيع"></canvas>
+  <video id="src" src="../../option-3/video/herd-wide.mp4" muted loop playsinline autoplay crossorigin="anonymous" style="display:none"></video>
+  <p class="sub">مزرعة بركة المدينة في العبور تربي العجول والخراف وتسجل رحلة كل رأس حتى يصل إليك.</p>
+  <div class="cta"><a class="btn" href="#grow">احجز أضحيتك مبكرًا</a><a class="btn o" href="https://wa.me/201004109043">واتساب</a></div>
+  <span class="scroll">مرر للأسفل</span>
+</section>
+
+<section class="sage grow" id="grow">
+  <div class="wrap ggrid">
+    <div>
+      <h2>أضحيتك تكبر معك</h2>
+      <p class="lead">احجز رأسك قبل العيد بأسابيع وتابعه بالصور والوزن على واتساب حتى يوم الذبح وتأتيك ذبيحتك باسمك.</p>
+      <ol class="steps">
+        <li><div><b>الحجز</b>تختار الرأس ويُسجل برقم أذنه باسمك.</div></li>
+        <li><div><b>المتابعة</b>تصلك صورة ووزن جديد كل أسبوع.</div></li>
+        <li><div><b>قبل العيد</b>تختار التجهيز والقطعيات وموعد الاستلام.</div></li>
+        <li><div><b>يوم الذبح</b>تُذبح أضحيتك وتُسلم لك أو تُوزع صدقة.</div></li>
+      </ol>
+    </div>
+    <div class="phone" aria-label="مثال لرسائل المتابعة">
+      <div class="screen" id="chat">
+        <div class="chat-h"><img src="../../option-3/images/brand/logo.webp" alt="">مزرعة بركة المدينة</div>
+        <div class="bub">تم تسجيل عجلك برقم الأذن 0142 باسمك.<time>الأسبوع الأول</time></div>
+        <div class="bub"><img src="../../option-3/images/stock/px-13223618.webp" alt="عجل في الحظيرة">تحديث أسبوعي لعجلك مع الصورة والوزن الجديد.<time>الأسبوع الثالث</time></div>
+        <div class="bub me">ما شاء الله شكرًا لكم.<time>الأسبوع الثالث</time></div>
+        <div class="bub">موعد اختيار التجهيز قبل العيد بعشرة أيام.<time>قبل العيد</time></div>
+      </div>
+      <p class="note" style="color:var(--sage);text-align:center">مثال توضيحي ورقم الأذن للعرض فقط</p>
+    </div>
+  </div>
+</section>
+
+<section class="tags" id="tags">
+  <div class="wrap"><h2>كل رأس له رقم</h2><p class="lead">بطاقة لكل رأس في المزرعة يراها العميل قبل الحجز وتُحدّث من لوحة التحكم.</p></div>
+  <div class="trow">
+    <article class="tag"><div class="no">0142</div><img src="../../option-3/images/stock/px-7584786.webp" alt="عجل"><dl><dt>النوع</dt><dd>عجل</dd><dt>الحالة</dt><dd>متاح للحجز</dd><dt>الوزن</dt><dd>يُحدّث أسبوعيًا</dd></dl></article>
+    <article class="tag"><div class="no">0157</div><img src="../../option-3/images/stock/px-8438555.webp" alt="عجل"><dl><dt>النوع</dt><dd>عجل</dd><dt>الحالة</dt><dd>سهمان متاحان</dd><dt>الوزن</dt><dd>يُحدّث أسبوعيًا</dd></dl></article>
+    <article class="tag"><div class="no">0311</div><img src="../../option-3/images/stock/px-9870853.webp" alt="خروف"><dl><dt>النوع</dt><dd>خروف</dd><dt>الحالة</dt><dd>متاح للحجز</dd><dt>الوزن</dt><dd>يُحدّث أسبوعيًا</dd></dl></article>
+    <article class="tag"><div class="no">0326</div><img src="../../option-3/images/stock/px-9906459.webp" alt="خروف"><dl><dt>النوع</dt><dd>خروف</dd><dt>الحالة</dt><dd>محجوز</dd><dt>الوزن</dt><dd>يُحدّث أسبوعيًا</dd></dl></article>
+    <article class="tag"><div class="no">0168</div><img src="../../option-3/images/stock/px-14866262.webp" alt="عجل"><dl><dt>النوع</dt><dd>عجل</dd><dt>الحالة</dt><dd>متاح للحجز</dd><dt>الوزن</dt><dd>يُحدّث أسبوعيًا</dd></dl></article>
+  </div>
+</section>
+
+<section class="pin" id="days">
+  <div class="stick">
+    <h2>يوميات المزرعة</h2>
+    <div class="strip" id="strip">
+      <figure><img src="../../option-3/images/stock/px-29831899.webp" alt="مربي مع العجول"><figcaption>صباح المزرعة</figcaption></figure>
+      <figure><img src="../../option-3/images/stock/px-32493226.webp" alt="عجل صغير على القش"><figcaption>راحة بعد الغذاء</figcaption></figure>
+      <figure><img src="../../option-3/images/stock/px-2971138.webp" alt="خروف"><figcaption>فحص يومي</figcaption></figure>
+      <figure><img src="../../option-3/images/stock/px-13223620.webp" alt="عجول تأكل"><figcaption>وقت العلف</figcaption></figure>
+      <figure><img src="../../option-3/images/stock/px-14789324.webp" alt="راعي يحمل خروفًا"><figcaption>رعاية بالأيدي</figcaption></figure>
+      <figure><img src="../../option-3/images/stock/px-33950037.webp" alt="عجول في الحظيرة"><figcaption>آخر النهار</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="film">
+  <video id="film" src="../../option-3/video/shepherd-wide.mp4" muted loop playsinline preload="metadata" poster="../../option-3/images/stock/px-14789324.webp"></video>
+  <div class="cap wrap"><h2>نربيها كأنها لنا</h2><button class="btn" id="fb" type="button">شغّل الفيديو</button></div>
+</section>
+
+<footer class="sage" id="contact">
+  <div class="wrap">
+    <h2>زورونا في العبور</h2>
+    <div class="row2">
+      <div><p>نرحب بزيارتك بموعد مسبق</p><p>واتساب <span dir="ltr">01004109043</span> وتليفون <span dir="ltr">01002602285</span></p><p>تقييم جوجل 4.7 من 52 تقييمًا</p></div>
+      <a class="btn" style="background:var(--olive);color:var(--sage)" href="https://wa.me/201004109043">احجز موعد زيارة</a>
+    </div>
+    <small>فكرة تصميم من إينوفا فيليج والصور والفيديو مؤقتة من Pexels والتكبيرات تسجيل مؤقت من Internet Archive</small>
+  </div>
+</footer>
+
+<button class="tkb" id="tkb" type="button" aria-pressed="false"><span class="bars"><i></i><i></i><i></i></span>تكبيرات العيد</button>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const cv=document.getElementById('word'),cx=cv.getContext('2d'),vid=document.getElementById('src');
+let FS=0;function fit(){const W=cv.width,H=cv.height;cx.font="700 100px 'Aref Ruqaa'";const m=cx.measureText('بركة');const w=m.width,h=(m.actualBoundingBoxAscent+m.actualBoundingBoxDescent)||100;FS=Math.floor(100*Math.min((W*.9)/w,(H*.86)/h));cx.font=`700 ${FS}px 'Aref Ruqaa'`;const m2=cx.measureText('بركة');OY=H/2+(m2.actualBoundingBoxAscent-m2.actualBoundingBoxDescent)/2}
+let OY=0;
+function drawWord(){const W=cv.width,H=cv.height;cx.clearRect(0,0,W,H);cx.globalCompositeOperation='source-over';cx.textAlign='center';cx.textBaseline='alphabetic';cx.font=`700 ${FS}px 'Aref Ruqaa'`;cx.fillStyle='#ABC8A2';cx.fillText('بركة',W/2,OY);if(vid.readyState>=2){cx.globalCompositeOperation='source-atop';const vr=vid.videoWidth/vid.videoHeight;let w=W,h=W/vr;if(h<H){h=H;w=H*vr}cx.globalAlpha=.7;cx.drawImage(vid,(W-w)/2,(H-h)/2,w,h);cx.globalAlpha=1;cx.globalCompositeOperation='source-over'}cx.lineWidth=3;cx.strokeStyle='#ABC8A2';cx.strokeText('بركة',W/2,OY)}
+let raf;function loop(){drawWord();raf=requestAnimationFrame(loop)}
+document.fonts.load("700 100px 'Aref Ruqaa'").then(()=>{fit();drawWord();vid.play().catch(()=>{});if(!matchMedia('(prefers-reduced-motion: reduce)').matches)loop()});
+const bubs=[...document.querySelectorAll('.bub')];const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){bubs.forEach((b,i)=>setTimeout(()=>b.classList.add('in'),i*700));io.disconnect()}},{threshold:.3});io.observe(document.getElementById('chat'));
+const pin=document.querySelector('.pin'),strip=document.getElementById('strip');
+function pinMove(){const r=pin.getBoundingClientRect(),total=pin.offsetHeight-innerHeight;const p=Math.min(1,Math.max(0,-r.top/total));const max=strip.scrollWidth-innerWidth+40;strip.style.transform=`translateX(${p*Math.max(0,max)}px)`}
+addEventListener('scroll',pinMove,{passive:true});addEventListener('resize',pinMove);pinMove();
+const film=document.getElementById('film'),fb=document.getElementById('fb');fb.onclick=()=>{if(film.paused){film.play();fb.textContent='إيقاف الفيديو'}else{film.pause();fb.textContent='شغّل الفيديو'}};
+</script>
+<script src="../takbir.js"></script>
+</body>
+</html>
