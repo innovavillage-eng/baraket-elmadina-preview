@@ -105,6 +105,7 @@ input.t:focus,textarea.t:focus{border-color:var(--sun)}
 .btn.p{background:var(--gold);color:#10301A;flex:1}
 .btn.s{background:transparent;color:var(--title);border:1px solid rgba(248,232,92,.45)}
 .btn.w{background:#25D366;color:#06301A;flex:1}
+.btn.w.sent{background:#1B7A43;color:#fff}
 .saved{font-size:12px;color:var(--soft);text-align:center;margin-top:10px}
 .sec-list{display:grid;gap:8px;margin-top:16px}
 .sec-list button{display:flex;align-items:center;gap:12px;width:100%;text-align:start;background:rgba(0,0,0,.14);border:1px solid var(--line);border-radius:6px;padding:12px 14px;cursor:pointer}
@@ -418,14 +419,16 @@ function render(){
     S.slice(1,-1).forEach((x,k)=>{ html+=`<h3><a href="#" data-go="${k+1}" style="color:inherit">${String(k+1).padStart(2,'0')} ${esc(x.title)}</a></h3>`;
       vqs(x).forEach(q=>{ const f=fmtVal(q), n=noteOf(q); html+=`<div class="row"><span>${esc(q.label)}</span><b class="${f||n||voices[q.id]?'':'empty'}">${esc(f||(n||voices[q.id]?'':'لم تتم الإجابة'))}</b>${n?`<em>${esc(n)}</em>`:''}${voices[q.id]?'<em>يوجد فويس</em>':''}</div>`; }); });
     html+=`</div><div class="noprint" style="display:flex;flex-direction:column;gap:10px;margin-top:18px">
-      <button class="btn w" id="send" type="button">أرسل الإجابات على واتساب</button>
+      <div id="parts" style="display:flex;flex-direction:column;gap:10px"></div><p class="saved" id="sendHint" style="margin:0">لو لم يفتح واتساب اضغط انسخ الإجابات ثم الصقها في محادثة واتساب مع إينوفا فيليج على الرقم 01113326663</p>
       ${vids.length?`<button class="btn p" id="sendv" type="button">أرسل الفويسات وعددها ${vids.length}</button>`:''}
       <button class="btn s" id="pdf" type="button">احفظ نسخة ملف PDF</button>
       <button class="btn s" id="copy" type="button">انسخ الإجابات</button>
       <button class="btn s" data-go="${S.length-2}" type="button">رجوع</button></div>
       <p class="saved noprint">بعد الإرسال سنرد عليك بملخص المرحلة الأولى والمواعيد</p>`;
     app.innerHTML=html;
-    document.getElementById('send').onclick=()=>{ const t=summary(); window.open(`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,'_blank'); };
+    const parts=splitSummary(); const box=document.getElementById('parts');
+    box.innerHTML=parts.map((t,k)=>`<a class="btn w" target="_blank" rel="noopener" href="https://api.whatsapp.com/send?phone=${WA}&text=${encodeURIComponent(t)}" data-part="${k}">${parts.length>1?`أرسل الجزء ${k+1} من ${parts.length} على واتساب`:'أرسل الإجابات على واتساب'}</a>`).join('');
+    box.querySelectorAll('[data-part]').forEach(a=>a.addEventListener('click',()=>{ try{ navigator.clipboard.writeText(parts[+a.dataset.part]); }catch(e){} a.classList.add('sent'); a.textContent='تم فتح واتساب '+(parts.length>1?'للجزء '+(+a.dataset.part+1):'')+' واضغط إرسال هناك'; }));
     const sv=document.getElementById('sendv'); if(sv) sv.onclick=()=>shareVoices(vids);
     document.getElementById('pdf').onclick=()=>window.print();
     document.getElementById('copy').onclick=async e=>{ try{ await navigator.clipboard.writeText(summary()); e.target.textContent='تم النسخ'; }catch(_){ e.target.textContent='انسخها من صفحة PDF'; } };
@@ -478,6 +481,13 @@ function summary(){
   return L.join('\n');
 }
 
+function splitSummary(){
+  const full=summary(), MAX=5000, blocks=full.split('\n\n'), out=[]; let cur='';
+  blocks.forEach(b=>{ if(!b.trim()) return; if((cur+'\n\n'+b).length>MAX && cur){ out.push(cur); cur=b; } else cur=cur?cur+'\n\n'+b:b;
+    while(cur.length>MAX){ const cut=cur.lastIndexOf('\n',MAX); const i=cut>200?cut:MAX; out.push(cur.slice(0,i)); cur=cur.slice(i).replace(/^\n+/,''); } });
+  if(cur) out.push(cur);
+  return out.length>1?out.map((t,k)=>`الجزء ${k+1} من ${out.length}\n`+t):out;
+}
 back.onclick=()=>{ if(st.i>0){ st.i--; save(); render(); } };
 next.onclick=()=>{ pop(); if(st.i<S.length-1){ st.i++; save(); render(); } };
 render();
