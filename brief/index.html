@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#1C4426">
+<meta name="theme-color" content="#183B21">
 <title>موقع مزرعة بركة المدينة خطوة بخطوة</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#1C4426;--bg2:#183B21;--card:#224F2C;--card2:#285A33;--line:rgba(217,146,1,.28);
+  --bg:#1C4426;--bg2:#183B21;--card:#224F2C;--card2:#285A33;--line:rgba(248,232,92,.22);
   --ink:#EEE8D6;--title:#FBF5E6;--muted:#C3CBB2;--soft:#9EAA94;
-  --gold:linear-gradient(115deg,#905A01 0%,#D99201 30%,#F6D27A 50%,#D99201 68%,#905A01 100%);
-  --sun:#D99201;--olive:#A9C25A;--danger:#E0796F;
+  --gold:#F8E85C;
+  --sun:#F8E85C;--olive:#A9C25A;--danger:#E0796F;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0}
-body{background:radial-gradient(900px 500px at 90% -10%,rgba(217,146,1,.12),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(169,194,90,.10),transparent 60%),var(--bg);color:var(--ink);font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif;font-size:16px;line-height:1.8;min-height:100vh}
+body{background:var(--bg);color:var(--ink);font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif;font-size:16px;line-height:1.8;min-height:100vh}
 button,input,textarea{font-family:inherit;font-size:inherit;color:inherit}
 .wrap{max-width:760px;margin:0 auto;padding:0 18px 140px}
 header.top{position:sticky;top:0;z-index:20;background:rgba(24,59,33,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
@@ -32,22 +32,22 @@ h1,h2,h3{font-family:'Alexandria',sans-serif;color:var(--title);margin:0;line-he
 h1{font-size:34px;font-weight:800}
 h2{font-size:26px;font-weight:800}
 h3{font-size:17px;font-weight:600;font-family:'IBM Plex Sans Arabic',sans-serif;line-height:1.6}
-.gold{background:var(--gold);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+.gold{color:var(--gold)}
 @keyframes shine{from{background-position:0 0}to{background-position:250% 0}}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--sun);font-weight:600;font-size:13px}
-.eyebrow:before{content:'';width:26px;height:1px;background:linear-gradient(90deg,var(--sun),transparent)}
+.eyebrow:before{content:'';width:26px;height:2px;background:var(--sun)}
 .hero{padding:34px 0 10px;display:flex;flex-direction:column;gap:14px}
 .lead{color:var(--muted);font-size:17px}
-.card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:10px;padding:18px;margin-top:14px;box-shadow:0 24px 40px -30px rgba(0,0,0,.6)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin-top:14px;box-shadow:0 24px 40px -30px rgba(0,0,0,.6)}
 .q .help{color:var(--soft);font-size:14px;margin-top:2px}
 .opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.opt{min-height:46px;padding:8px 14px;border-radius:4px;border:1px solid rgba(246,210,122,.35);background:rgba(0,0,0,.12);cursor:pointer;font-weight:600;font-size:15px;text-align:start;transition:.15s}
+.opt{min-height:46px;padding:8px 14px;border-radius:4px;border:1px solid rgba(248,232,92,.35);background:rgba(0,0,0,.12);cursor:pointer;font-weight:600;font-size:15px;text-align:start;transition:.15s}
 .opt:hover{border-color:var(--sun)}
-.opt.on{background:var(--gold);border-color:transparent;color:#fff;box-shadow:0 10px 22px -12px rgba(144,90,1,.9)}
+.opt.on{background:var(--gold);border-color:transparent;color:#10301A}
 .opt.rec{border-style:dashed}
 .opt small{display:block;font-weight:500;font-size:12px;opacity:.85}
-.chip{display:inline-block;font-size:11px;padding:1px 8px;border-radius:3px;background:rgba(246,210,122,.16);color:#F6D27A;margin-inline-start:6px;vertical-align:middle}
-input.t,textarea.t{width:100%;margin-top:10px;background:rgba(0,0,0,.2);border:1px solid rgba(246,210,122,.3);border-radius:6px;padding:12px 14px;outline:none;color:var(--title)}
+.chip{display:inline-block;font-size:11px;padding:1px 8px;border-radius:3px;background:rgba(248,232,92,.16);color:#F8E85C;margin-inline-start:6px;vertical-align:middle}
+input.t,textarea.t{width:100%;margin-top:10px;background:rgba(0,0,0,.2);border:1px solid rgba(248,232,92,.3);border-radius:6px;padding:12px 14px;outline:none;color:var(--title)}
 textarea.t{min-height:96px;resize:vertical}
 input.t:focus,textarea.t:focus{border-color:var(--sun)}
 .confirm{display:flex;flex-direction:column;gap:10px}
@@ -56,16 +56,29 @@ input.t:focus,textarea.t:focus{border-color:var(--sun)}
 .yn{display:flex;gap:8px;margin-top:4px}
 .sw{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
 .sw button{border:2px solid transparent;border-radius:8px;padding:0;overflow:hidden;cursor:pointer;background:none;text-align:center}
-.sw button.on{border-color:#F6D27A;box-shadow:0 0 0 3px rgba(246,210,122,.25)}
+.sw button.on{border-color:#F8E85C;box-shadow:0 0 0 3px rgba(248,232,92,.25)}
 .sw .pv{height:96px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;padding:8px}
 .sw .pv b{font-family:'Alexandria';color:#FBF5E6;font-size:14px}
 .sw .pv i{display:block;width:60%;height:8px;border-radius:2px;background:var(--gold)}
 .sw .lb{display:block;font-size:13px;font-weight:600;padding:6px;background:rgba(0,0,0,.25)}
+.cgrid{display:grid;gap:10px;margin-top:12px}
+.cc{display:flex;align-items:stretch;border:1px solid rgba(248,232,92,.35);border-radius:6px;overflow:hidden}
+.cc.on{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.ccb{flex:1;text-align:start;background:rgba(0,0,0,.12);border:0;padding:12px 14px;cursor:pointer;color:var(--title)}
+.cc.on .ccb{background:var(--gold);color:#10301A}
+.ccb b{display:block;font-size:16px}.ccb small{display:block;font-size:13px;opacity:.85;line-height:1.6}
+.cl{display:flex;align-items:center;padding:0 14px;background:rgba(0,0,0,.25);color:var(--gold);font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+.chk{display:grid;gap:8px;margin-top:12px}
+.ck{display:flex;gap:12px;align-items:flex-start;text-align:start;background:rgba(0,0,0,.12);border:1px solid rgba(248,232,92,.3);border-radius:6px;padding:12px 14px;cursor:pointer;color:var(--title)}
+.ck i{flex:none;width:24px;height:24px;border:2px solid var(--gold);border-radius:4px;margin-top:3px;position:relative}
+.ck.on i{background:var(--gold)}
+.ck.on i:after{content:'';position:absolute;left:7px;top:2px;width:6px;height:12px;border:solid #10301A;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.ck b{display:block;font-size:16px}.ck small{display:block;font-size:13px;color:var(--muted);line-height:1.6}
 .nav{position:fixed;inset-inline:0;bottom:0;z-index:20;background:rgba(24,59,33,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:12px 18px calc(12px + env(safe-area-inset-bottom))}
 .nav .in{max-width:760px;margin:0 auto;display:flex;gap:10px}
 .btn{min-height:50px;padding:0 20px;border-radius:4px;border:0;cursor:pointer;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
-.btn.p{background:var(--gold);color:#fff;flex:1;box-shadow:0 12px 24px -14px rgba(144,90,1,.9)}
-.btn.s{background:transparent;color:var(--title);border:1px solid rgba(246,210,122,.45)}
+.btn.p{background:var(--gold);color:#10301A;flex:1}
+.btn.s{background:transparent;color:var(--title);border:1px solid rgba(248,232,92,.45)}
 .btn.w{background:#25D366;color:#06301A;flex:1}
 .saved{font-size:12px;color:var(--soft);text-align:center;margin-top:10px}
 .sec-list{display:grid;gap:8px;margin-top:16px}
@@ -73,7 +86,7 @@ input.t:focus,textarea.t:focus{border-color:var(--sun)}
 .sec-list .k{font-family:'Alexandria';font-weight:800;font-size:18px;width:34px}
 .sec-list .d{margin-inline-start:auto;font-size:12px;color:var(--soft)}
 .sec-list .ok{color:var(--olive)}
-.rev h3{margin-top:12px;color:#F6D27A;font-family:'Alexandria';font-size:16px}
+.rev h3{margin-top:12px;color:#F8E85C;font-family:'Alexandria';font-size:16px}
 .rev .row{display:flex;flex-direction:column;border-top:1px solid rgba(255,255,255,.08);padding:8px 0}
 .rev .row span{color:var(--soft);font-size:13px}
 .rev .row b{font-weight:600}
@@ -86,7 +99,7 @@ input.t:focus,textarea.t:focus{border-color:var(--sun)}
   .card{background:#fff;border:1px solid #ccc;box-shadow:none;break-inside:avoid}
   h1,h2,h3,.rev h3{color:#1A3F22!important}
   .rev .row span{color:#555}
-  .gold{color:#905A01;-webkit-text-fill-color:#905A01}
+  .gold{color:#6B5E00}
 }
 </style>
 </head>
@@ -112,76 +125,123 @@ input.t:focus,textarea.t:focus{border-color:var(--sun)}
 /* Interactive brief for the Baraket El Madina website.
    Answers stay on this device until the client sends them to Innova Village on WhatsApp. */
 const WA = '201113326663';
-const KEY = 'baraka-brief-v1';
-const R = {v:'rec',t:'رشحوا لي الأنسب',rec:true};
+const KEY = 'baraka-brief-v2';
+const C = (v,t,d)=>({v,t,d,href:`../concepts/${v}/`});
 
 const S = [
  {id:'intro', title:'أهلًا بك', kind:'intro'},
  {id:'understood', title:'هذا ما فهمناه منك', lead:'راجع كل نقطة واضغط صح أو يحتاج تعديل واكتب التعديل إن وجد', qs:[
-  {id:'u1',type:'confirm',label:'التصميم المختار هو الاقتراح الثالث الأخضر والذهبي مع تفتيح الخلفية درجة أو درجتين'},
   {id:'u2',type:'confirm',label:'الموقع باللغة العربية فقط'},
   {id:'u3',type:'confirm',label:'هدف الموقع الأول تعريف العميل بالمزرعة ونشاطها بالصور والفيديو طول السنة وفي موسم الأضحى بشكل خاص'},
   {id:'u4',type:'confirm',label:'البيع من الموقع على مسارين منفصلين وهما بيع طول السنة يتوقف قبل العيد بأيام وبيع العيد بتفاصيله الخاصة'},
   {id:'u5',type:'confirm',label:'في بيع العيد يوجد عجل كامل ومشاركات رباعية وسباعية تجمعها المزرعة وخدمة جزارة'},
   {id:'u6',type:'confirm',label:'العميل يؤكد طلبه على واتساب ثم يرسل دفعة الحجز عن طريق إنستاباي'},
   {id:'u7',type:'confirm',label:'نحتاج لوحة تحكم سهلة نرفع منها الصور والفيديو ونغير الأسعار بأنفسنا'},
-  {id:'u8',type:'confirm',label:'نريد سلايدر متحرك وتأثيرات صوتية خفيفة وتكبيرات العيد في الموسم فقط'},
-  {id:'u9',type:'confirm',label:'لدينا صور وفيديوهات خام من الموسم الماضي مع المصممة نستخدمها في الموقع'}
+  {id:'u8',type:'confirm',label:'نريد صورًا متحركة وتأثيرات صوتية خفيفة وزر تكبيرات العيد'},
+  {id:'u9',type:'confirm',label:'لدينا صور وفيديوهات خام من الموسم الماضي مع المصممة نستخدمها في الموقع'},
+  {id:'u10',type:'confirm',label:'تبيعون أيضًا عجول تسمين صغيرة للمربين وأصحاب مزارع التسمين كما في إعلان الدفعة الأخيرة'}
  ]},
- {id:'look', title:'الشكل والتفاعل', lead:'اختر ما يعجبك ولو لم تكن متأكدًا اختر رشحوا لي', qs:[
-  {id:'shade',type:'swatch',label:'درجة الخلفية التي تريحك',opts:[{v:'#13311B',t:'الحالية'},{v:'#1C4426',t:'أفتح درجة'},{v:'#27553A',t:'أفتح درجتين'}]},
-  {id:'slider',type:'single',label:'الواجهة الرئيسية',opts:[{v:'slider',t:'سلايدر صور يتحرك'},{v:'video',t:'فيديو المزرعة يعمل في الخلفية'},{v:'both',t:'فيديو ثم سلايدر تحته'},R]},
-  {id:'clicksound',type:'single',label:'صوت خفيف عند الضغط على الأيقونات',opts:[{v:'yes',t:'نعم صوت هادئ جدًا'},{v:'no',t:'بدون صوت'},R]},
-  {id:'takbeer',type:'single',label:'تكبيرات العيد',help:'المتصفحات لا تسمح بتشغيل الصوت وحده عند فتح الصفحة فسيظهر زر تشغيل واضح للزائر',opts:[{v:'season',t:'زر تكبيرات في موسم العيد فقط'},{v:'always',t:'زر صوتي طول السنة بأذكار خفيفة'},{v:'no',t:'بدون صوت'}]},
-  {id:'dhikr',type:'single',label:'لمسة ذكر مكتوبة تظهر بهدوء مثل سبحان الله والحمد لله',opts:[{v:'yes',t:'نعم'},{v:'no',t:'لا'},R]}
+ {id:'design', title:'اختر التصميم', lead:'افتح كل تصميم من الزر الخاص به ثم ارجع واختر الأقرب لك', qs:[
+  {id:'concept',type:'concept',label:'أي تصميم من الخمسة أقرب لك',opts:[
+    C('a','المزرعة الورقية','مزرعة مرسومة بطبقات تتحرك وأبواب حظيرة تنفتح'),
+    C('b','التذكرة الجريئة','كلمة بركة ضخمة والحجز على شكل تذاكر'),
+    C('c','نصفان','الصفحة نصفان واحد للبيع طوال العام وواحد لموسم العيد'),
+    C('d','سجل القطيع','بطاقة لكل رأس ومتابعة الأضحية أسبوعيًا'),
+    C('e','بوست المزرعة','رسومات بقرة وخروف بالصوت وستوري مثل إنستجرام')]},
+  {id:'likes',type:'multi',label:'ما الذي أعجبك من التصميمات الأخرى ونضيفه لتصميمك',opts:[
+    {v:'doors',t:'أبواب الحظيرة التي تنفتح'},{v:'months',t:'شريط شهور السنة الهجرية'},{v:'tickets',t:'تذاكر الحجز'},{v:'road',t:'طريق الطلب الذي يمشي عليه العجل'},
+    {v:'split',t:'الشاشة المقسومة نصفين'},{v:'invoice',t:'الفاتورة المبدئية للطلب'},{v:'word',t:'كلمة بركة بفيديو داخل الحروف'},{v:'follow',t:'رسائل متابعة الأضحية كل أسبوع'},
+    {v:'tags',t:'بطاقة لكل رأس برقمه'},{v:'toons',t:'رسومات البقرة والخروف بالصوت'},{v:'stories',t:'الستوري والتصويت'}],other:true},
+  {id:'dislike',type:'textarea',label:'اكتب هنا أي شيء لم يعجبك في أي تصميم',ph:'مثل الألوان أو الخط أو حركة معينة'},
+  {id:'hero',type:'single',label:'أول ما يراه الزائر',opts:[{v:'slider',t:'صور تتحرك'},{v:'video',t:'فيديو المزرعة'},{v:'both',t:'فيديو ثم صور تحته'}]},
+  {id:'clicksound',type:'single',label:'صوت خفيف عند الضغط على الأزرار',opts:[{v:'yes',t:'نعم صوت هادئ'},{v:'no',t:'بدون صوت'}]},
+  {id:'takbeer',type:'single',label:'زر تكبيرات العيد',help:'المتصفحات لا تسمح بتشغيل الصوت وحده فيعمل الصوت عندما يضغط الزائر على الزر',opts:[{v:'always',t:'يظهر طول السنة'},{v:'season',t:'يظهر في موسم العيد فقط'},{v:'no',t:'بدون تكبيرات'}]},
+  {id:'dhikr',type:'single',label:'ذكر مكتوب يظهر بهدوء مثل سبحان الله والحمد لله',opts:[{v:'yes',t:'نعم'},{v:'no',t:'لا'}]}
  ]},
  {id:'farm', title:'عن المزرعة', lead:'هذه المعلومات تظهر في صفحة من نحن وتساعد في الظهور على جوجل', qs:[
-  {id:'since',type:'text',label:'سنة بداية المزرعة',ph:'مثل 2010'},
-  {id:'place',type:'text',label:'مكان المزرعة كما تحب أن يكتب',ph:'المدينة والمنطقة'},
-  {id:'activity',type:'multi',label:'نشاط المزرعة',opts:[{v:'fatten',t:'تسمين عجول'},{v:'breed',t:'تربية وإنتاج'},{v:'sheep',t:'تربية خراف'},{v:'goat',t:'ماعز'},{v:'buffalo',t:'جاموس'},{v:'slaughter',t:'خدمة جزارة'}],other:true},
+  {id:'owner',type:'text',label:'اسم صاحب المزرعة أو المسؤول كما يظهر في الموقع',ph:'الاسم'},
+  {id:'since',type:'text',label:'سنة بداية المزرعة',ph:'مثل 2010',ltr:true},
+  {id:'place',type:'text',label:'عنوان المزرعة كما تحب أن يكتب',pre:'العبور جمعية أحمد عرابي خط 5 وسط'},
+  {id:'map',type:'text',label:'رابط موقع المزرعة على خرائط جوجل',ph:'الصق الرابط هنا',ltr:true},
+  {id:'area',type:'text',label:'مساحة المزرعة التقريبية',ph:'مثل 5 أفدنة'},
+  {id:'capCalf',type:'text',label:'عدد العجول في المزرعة تقريبًا',ph:'مثل 150',ltr:true},
+  {id:'capSheep',type:'text',label:'عدد الخراف في المزرعة تقريبًا',ph:'مثل 300',ltr:true},
+  {id:'activity',type:'multi',label:'نشاط المزرعة',opts:[{v:'fatten',t:'تسمين عجول'},{v:'young',t:'بيع عجول تسمين للمربين'},{v:'breed',t:'تربية وإنتاج'},{v:'sheep',t:'تربية خراف'},{v:'goat',t:'ماعز'},{v:'buffalo',t:'جاموس'},{v:'slaughter',t:'خدمة جزارة'}],pre:['fatten','young'],other:true},
   {id:'breeds',type:'multi',label:'السلالات المتوفرة عادة',opts:[{v:'baladi',t:'بلدي'},{v:'holstein',t:'هولشتاين'},{v:'friesian',t:'فريزيان'},{v:'simmental',t:'سيمنتال'},{v:'barki',t:'خراف برقي'},{v:'rahmani',t:'خراف رحماني'},{v:'ossimi',t:'خراف أوسيمي'}],other:true},
-  {id:'values',type:'multi',label:'القيم التي تريد إبرازها',opts:[{v:'quality',t:'الجودة'},{v:'trust',t:'الثقة'},{v:'honesty',t:'الأمانة'},{v:'clean',t:'النظافة'},{v:'vet',t:'الرعاية البيطرية'},{v:'natural',t:'تغذية طبيعية'}],pre:['quality','trust','honesty'],other:true},
-  {id:'about',type:'textarea',label:'اكتب عن المزرعة بأسلوبك ولو سطرين ونحن نعيد صياغتها',ph:'قصة المزرعة وما يميزكم'},
-  {id:'aware',type:'single',label:'المحتوى التوعوي',opts:[{v:'videos',t:'فيديوهاتي التوعوية'},{v:'articles',t:'مقالات قصيرة تكتبها إينوفا'},{v:'both',t:'الاثنان'},R]},
-  {id:'media',type:'single',label:'من يرسل لنا الصور والفيديوهات الخام',opts:[{v:'designer',t:'المصممة ترسلها مباشرة'},{v:'me',t:'أنا أرسلها'},{v:'shoot',t:'نحتاج تصوير جديد'}]}
+  {id:'feed',type:'multi',label:'تغذية الرؤوس',opts:[{v:'conc',t:'علف مركز'},{v:'hay',t:'دريس'},{v:'silage',t:'سيلاج'},{v:'clover',t:'برسيم أخضر'},{v:'straw',t:'تبن'},{v:'own',t:'أعلاف من إنتاج المزرعة'}],other:true},
+  {id:'vet',type:'single',label:'الرعاية البيطرية',opts:[{v:'resident',t:'طبيب بيطري مقيم'},{v:'visits',t:'زيارات دورية من طبيب'},{v:'need',t:'عند الحاجة'}]},
+  {id:'vaccRec',type:'single',label:'يوجد سجل تحصينات وتجريعات لكل رأس',opts:[{v:'yes',t:'نعم'},{v:'no',t:'لا'}]},
+  {id:'values',type:'multi',label:'القيم التي تريد إبرازها',opts:[{v:'quality',t:'الجودة'},{v:'trust',t:'الثقة'},{v:'honesty',t:'الأمانة'},{v:'clean',t:'النظافة'},{v:'vetv',t:'الرعاية البيطرية'},{v:'natural',t:'تغذية طبيعية'}],pre:['quality','trust','honesty'],other:true},
+  {id:'unique',type:'multi',label:'ما الذي يميزكم عن غيركم',opts:[{v:'price',t:'الأسعار'},{v:'weight',t:'الوزن الحقيقي'},{v:'clean',t:'النظافة'},{v:'fast',t:'سرعة التسليم'},{v:'inside',t:'الجزارة داخل المزرعة'},{v:'exp',t:'الخبرة الطويلة'}],other:true},
+  {id:'visits',type:'single',label:'زيارة العملاء للمزرعة',opts:[{v:'appt',t:'مسموحة بموعد'},{v:'open',t:'مسموحة في أي وقت'},{v:'no',t:'غير متاحة'}]},
+  {id:'hours',type:'text',label:'أيام ومواعيد الزيارة',ph:'مثل كل يوم من 9 صباحًا إلى 5 مساءً'},
+  {id:'aware',type:'single',label:'المحتوى التوعوي',opts:[{v:'videos',t:'فيديوهاتي التوعوية'},{v:'articles',t:'مقالات قصيرة تكتبها إينوفا'},{v:'both',t:'الاثنان'}]},
+  {id:'media',type:'single',label:'من يرسل لنا الصور والفيديوهات الخام',opts:[{v:'designer',t:'المصممة ترسلها مباشرة'},{v:'me',t:'أنا أرسلها'},{v:'shoot',t:'نحتاج تصوير جديد'}]},
+  {id:'fb',type:'text',label:'رابط صفحة فيسبوك',ph:'الصق الرابط هنا',ltr:true},
+  {id:'ig',type:'text',label:'رابط إنستجرام إن وجد',ph:'الصق الرابط هنا',ltr:true},
+  {id:'tt',type:'text',label:'رابط تيك توك إن وجد',ph:'الصق الرابط هنا',ltr:true}
  ]},
- {id:'products', title:'المنتجات والأسعار', qs:[
-  {id:'sell',type:'multi',label:'ما الذي تبيعه من خلال الموقع',opts:[{v:'calf',t:'عجول'},{v:'sheep',t:'خراف'},{v:'goat',t:'ماعز'},{v:'meat',t:'لحوم مجهزة'}],pre:['calf','sheep']},
-  {id:'pricing',type:'single',label:'طريقة التسعير',opts:[{v:'live',t:'بالكيلو القائم'},{v:'head',t:'سعر ثابت للرأس'},{v:'both',t:'حسب الحالة'},R]},
-  {id:'showprice',type:'single',label:'عرض السعر في الموقع',opts:[{v:'show',t:'نعرض السعر واضحًا'},{v:'from',t:'نعرض يبدأ من'},{v:'hide',t:'نخفيه ونطلب التواصل'},R]},
-  {id:'ranges',type:'textarea',label:'نطاقات الأوزان والأسعار الحالية لو متاحة',help:'اكتبها كما تعرفها وسنرتبها نحن ويمكن تغييرها بعد ذلك من لوحة التحكم',ph:'عجول من 350 إلى 450 كيلو بسعر كذا للكيلو القائم'}
+ {id:'products', title:'المنتجات والأسعار', lead:'الأسعار يمكن تغييرها في أي وقت من لوحة التحكم', qs:[
+  {id:'sell',type:'multi',label:'ما الذي تبيعه من خلال الموقع',opts:[{v:'calf',t:'عجول'},{v:'young',t:'عجول تسمين للمربين'},{v:'sheep',t:'خراف'},{v:'goat',t:'ماعز'},{v:'meat',t:'لحوم مجهزة'}],pre:['calf','young','sheep']},
+  {id:'pricing',type:'single',label:'طريقة التسعير',opts:[{v:'live',t:'بالكيلو القائم'},{v:'head',t:'سعر ثابت للرأس'},{v:'both',t:'حسب الحالة'}]},
+  {id:'showprice',type:'single',label:'عرض السعر في الموقع',opts:[{v:'show',t:'نعرض السعر واضحًا'},{v:'from',t:'نعرض يبدأ من'},{v:'hide',t:'نخفيه ونطلب التواصل'}]},
+  {id:'wCalf',type:'text',label:'أوزان العجول المتاحة الآن',ph:'مثل من 350 إلى 450 كجم'},
+  {id:'pCalf',type:'text',label:'سعر كيلو القائم للعجول',ph:'بالجنيه',ltr:true},
+  {id:'wYoung',type:'text',label:'أوزان عجول التسمين للمربين',pre:'متوسط 240 كجم'},
+  {id:'pYoung',type:'text',label:'سعر عجل التسمين أو سعر الكيلو',ph:'بالجنيه'},
+  {id:'wSheep',type:'text',label:'أوزان الخراف المتاحة الآن',ph:'مثل من 40 إلى 60 كجم'},
+  {id:'pSheep',type:'text',label:'سعر كيلو القائم للخراف',ph:'بالجنيه',ltr:true},
+  {id:'pButcher',type:'text',label:'سعر خدمة الجزارة',ph:'للعجل وللخروف'}
  ]},
  {id:'yearly', title:'البيع طول السنة', qs:[
-  {id:'close',type:'single',label:'مدة إيقاف البيع العام قبل العيد',opts:[{v:'2',t:'يومين'},{v:'3',t:'ثلاثة أيام'},{v:'7',t:'أسبوع'},R]},
+  {id:'close',type:'single',label:'مدة إيقاف البيع العام قبل العيد',opts:[{v:'2',t:'يومان'},{v:'3',t:'ثلاثة أيام'},{v:'7',t:'أسبوع'}],other:true},
   {id:'closeHow',type:'single',label:'طريقة الإيقاف',opts:[{v:'auto',t:'تلقائي في الموعد'},{v:'manual',t:'نوقفه بأنفسنا بزر'},{v:'both',t:'تلقائي ونقدر نتحكم يدويًا'}]},
   {id:'chooses',type:'multi',label:'ما الذي يختاره العميل وهو يطلب',opts:[{v:'type',t:'النوع عجل أو خروف'},{v:'weight',t:'نطاق الوزن'},{v:'butcher',t:'خدمة الجزارة'},{v:'cuts',t:'القطعيات'},{v:'pack',t:'طريقة التعبئة'},{v:'offal',t:'السقط'},{v:'charity',t:'كله صدقة'},{v:'delivery',t:'الاستلام أو التوصيل'}],pre:['type','weight','butcher','cuts','pack','offal','charity']},
-  {id:'pack',type:'single',label:'التعبئة',opts:[{v:'mixed',t:'كيلوهات مخلوطة'},{v:'bycut',t:'حسب القطعيات'},{v:'choice',t:'العميل يختار'},R]},
+  {id:'pack',type:'single',label:'التعبئة',opts:[{v:'mixed',t:'كيلوهات مخلوطة'},{v:'bycut',t:'حسب القطعيات'},{v:'choice',t:'العميل يختار'}]},
   {id:'offal',type:'single',label:'السقط',opts:[{v:'all',t:'يستلمه كله'},{v:'pick',t:'يختار ما يريد منه'},{v:'leave',t:'يتركه للمزرعة'},{v:'choice',t:'العميل يختار من الثلاثة'}]},
   {id:'charityAll',type:'single',label:'خيار الذبيحة كلها صدقة بدون قطعيات',opts:[{v:'yes',t:'نعم نوفره'},{v:'no',t:'لا'}]},
   {id:'delivery',type:'multi',label:'الاستلام والتوصيل',opts:[{v:'farm',t:'استلام من المزرعة'},{v:'cairo',t:'توصيل داخل القاهرة الكبرى'},{v:'gov',t:'توصيل للمحافظات'}],other:true},
-  {id:'cuts',type:'textarea',label:'القطعيات التي تقدمونها',ph:'فخدة كاملة وكتف وريش وكفتة ومفروم وغيرها'}
+  {id:'cuts',type:'multi',label:'القطعيات التي تقدمونها',opts:[{v:'leg',t:'فخذ'},{v:'shoulder',t:'كتف'},{v:'ribs',t:'ريش'},{v:'shank',t:'موزة'},{v:'cubes',t:'لحم مكعبات'},{v:'mince',t:'مفروم'},{v:'kofta',t:'كفتة'},{v:'liver',t:'كبدة'}],other:true}
  ]},
  {id:'eid', title:'بيع العيد', qs:[
   {id:'eidTypes',type:'multi',label:'ما الذي يتاح في العيد',opts:[{v:'calf',t:'عجل كامل'},{v:'s4',t:'مشاركة رباعية'},{v:'s7',t:'مشاركة سباعية'},{v:'sheep',t:'خروف'},{v:'goat',t:'ماعز'}],pre:['calf','s4','s7','sheep']},
   {id:'shares',type:'single',label:'المشاركات',opts:[{v:'farm',t:'المزرعة تجمع الشركاء'},{v:'own',t:'العميل يأتي بشركائه'},{v:'both',t:'الاثنان متاح'}]},
-  {id:'showSeats',type:'single',label:'عرض الأسهم المتبقية في كل عجل للزائر',opts:[{v:'yes',t:'نعم يرى الأماكن الفاضية'},{v:'no',t:'لا'},R]},
-  {id:'slaughterWhere',type:'single',label:'الذبح',opts:[{v:'farm',t:'في المزرعة فقط'},{v:'live',t:'العميل يستلم حي فقط'},{v:'both',t:'العميل يختار'}],pre:'both'},
-  {id:'liveDays',type:'multi',label:'مواعيد استلام الحي المتاحة',opts:[{v:'b2',t:'قبل الوقفة بيومين'},{v:'b1',t:'قبل الوقفة بيوم'},{v:'waqfa',t:'يوم الوقفة'},{v:'eve',t:'ليلة العيد'}]},
+  {id:'showSeats',type:'single',label:'عرض الأسهم المتبقية في كل عجل للزائر',opts:[{v:'yes',t:'نعم يرى الأماكن الفارغة'},{v:'no',t:'لا'}]},
+  {id:'slaughterWhere',type:'single',label:'الذبح',opts:[{v:'farm',t:'في المزرعة فقط'},{v:'live',t:'العميل يستلم حيًا فقط'},{v:'both',t:'العميل يختار'}],pre:'both'},
+  {id:'liveDays',type:'multi',label:'مواعيد استلام الرؤوس الحية',opts:[{v:'b2',t:'قبل الوقفة بيومين'},{v:'b1',t:'قبل الوقفة بيوم'},{v:'waqfa',t:'يوم الوقفة'},{v:'eve',t:'ليلة العيد'}]},
   {id:'slDays',type:'multi',label:'أيام الذبح في المزرعة',opts:[{v:'d1',t:'أول يوم العيد'},{v:'d2',t:'ثاني يوم'},{v:'d3',t:'ثالث يوم'},{v:'d4',t:'رابع يوم'}]},
-  {id:'sheepCuts',type:'multi',label:'اختيارات تقطيع الخروف في العيد',opts:[{v:'leg',t:'فخدة سليمة'},{v:'shoulder',t:'كتف سليم'},{v:'ribs',t:'ريش'},{v:'mixed',t:'الباقي كيلوهات مخلوطة'}],pre:['leg','shoulder','mixed']},
-  {id:'video',type:'single',label:'فيديو الذبح باسم العميل لمن هو خارج مصر',opts:[{v:'yes',t:'نعم'},{v:'no',t:'لا'},R]},
+  {id:'sheepCuts',type:'multi',label:'اختيارات تقطيع الخروف في العيد',opts:[{v:'leg',t:'فخذ سليم'},{v:'shoulder',t:'كتف سليم'},{v:'ribs',t:'ريش'},{v:'mixed',t:'الباقي كيلوهات مخلوطة'}],pre:['leg','shoulder','mixed']},
+  {id:'video',type:'single',label:'فيديو الذبح باسم العميل لمن هو خارج مصر',opts:[{v:'yes',t:'نعم'},{v:'no',t:'لا'}]},
   {id:'distribute',type:'single',label:'التوزيع على المحتاجين نيابة عن العميل',opts:[{v:'yes',t:'نعم نوفره'},{v:'no',t:'لا'}]}
  ]},
  {id:'pay', title:'الحجز والدفع', qs:[
-  {id:'deposit',type:'single',label:'دفعة الحجز',opts:[{v:'20',t:'عشرون في المائة'},{v:'30',t:'ثلاثون في المائة'},{v:'50',t:'خمسون في المائة'},{v:'fixed',t:'مبلغ ثابت'},R]},
+  {id:'deposit',type:'single',label:'دفعة الحجز',opts:[{v:'20',t:'عشرون في المائة'},{v:'30',t:'ثلاثون في المائة'},{v:'50',t:'خمسون في المائة'},{v:'fixed',t:'مبلغ ثابت'}]},
+  {id:'fixedAmt',type:'text',label:'قيمة المبلغ الثابت إن اخترته',ph:'بالجنيه',ltr:true},
   {id:'methods',type:'multi',label:'طرق الدفع',opts:[{v:'instapay',t:'إنستاباي'},{v:'wallet',t:'محفظة إلكترونية'},{v:'cash',t:'كاش في المزرعة'},{v:'card',t:'بطاقة بنكية من الموقع'}],pre:['instapay']},
-  {id:'cancel',type:'single',label:'إلغاء الحجز',opts:[{v:'refund7',t:'يسترد العربون قبل العيد بأسبوع'},{v:'norefund',t:'العربون لا يسترد'},{v:'move',t:'لا يسترد لكن يمكن تحويله لموعد آخر'},R]},
-  {id:'notify',type:'multi',label:'تصلكم الطلبات على',opts:[{v:'wa',t:'واتساب'},{v:'mail',t:'إيميل'},{v:'panel',t:'لوحة التحكم'}],pre:['wa','panel']}
+  {id:'ipa',type:'text',label:'عنوان إنستاباي أو الرقم الذي يُحول عليه العربون',ph:'مثل name@instapay',ltr:true},
+  {id:'cancel',type:'single',label:'إلغاء الحجز',opts:[{v:'refund7',t:'يسترد العربون قبل العيد بأسبوع'},{v:'norefund',t:'العربون لا يسترد'},{v:'move',t:'لا يسترد لكن يمكن تحويله لموعد آخر'}],other:true},
+  {id:'notify',type:'multi',label:'تصلكم الطلبات على',opts:[{v:'wa',t:'واتساب'},{v:'mail',t:'إيميل'},{v:'panel',t:'لوحة التحكم'}],pre:['wa','panel']},
+  {id:'waNum',type:'text',label:'رقم واتساب الذي تصل عليه الطلبات',pre:'01004109043',ltr:true}
  ]},
- {id:'admin', title:'لوحة التحكم', qs:[
+ {id:'admin', title:'لوحة التحكم والأدوات', qs:[
   {id:'who',type:'single',label:'من يدير الموقع يوميًا',opts:[{v:'me',t:'أنا'},{v:'staff',t:'موظف من المزرعة'},{v:'both',t:'أنا وموظف'},{v:'innova',t:'إينوفا تديره لنا'}]},
   {id:'edit',type:'multi',label:'ما تريد تغييره بنفسك',opts:[{v:'prices',t:'الأسعار'},{v:'media',t:'الصور والفيديو'},{v:'animals',t:'الرؤوس المتاحة'},{v:'open',t:'فتح وقفل الحجز'},{v:'seats',t:'أسهم المشاركات'},{v:'articles',t:'المقالات'}],pre:['prices','media','animals','open','seats']},
-  {id:'tools',type:'multi',label:'أدوات الأضحية التي تريد إبقاءها',help:'هذه الأدوات موجودة في المعاينة الآن ويمكن حذف ما لا تحتاجه',opts:[{v:'picker',t:'اختر أضحيتك'},{v:'net',t:'القائم والصافي'},{v:'share',t:'السهم في العجل'},{v:'valid',t:'هل أضحيتي تجزئ'},{v:'dist',t:'توزيع اللحم'},{v:'tape',t:'الوزن بالمتر'},{v:'remind',t:'تذكير المواعيد'}],pre:['picker','net','share','valid','dist','tape','remind']}
+  {id:'tools',type:'check',label:'علّم على الأدوات التي تريدها في الموقع',help:'كل أداة تساعد الزائر قبل الشراء ويمكنك اختيار أي عدد منها',opts:[
+    {v:'picker',t:'اختر أضحيتك',d:'أسئلة قليلة ترشح للزائر عجلًا أو سهمًا أو خروفًا'},
+    {v:'net',t:'القائم والصافي',d:'يحسب اللحم الصافي المتوقع من الوزن القائم'},
+    {v:'share',t:'السهم في العجل',d:'يحسب نصيب كل شريك في العجل'},
+    {v:'valid',t:'هل أضحيتي تجزئ',d:'يراجع شروط السن والسلامة'},
+    {v:'dist',t:'توزيع اللحم',d:'يقسم اللحم بين البيت والأقارب والصدقة'},
+    {v:'tape',t:'الوزن بالمتر',d:'يقدر الوزن من قياس محيط الصدر'},
+    {v:'remind',t:'تذكير المواعيد',d:'يرسل للزائر تذكيرًا بمواعيد الحجز والذبح'}]}
+ ]},
+ {id:'ads', title:'الإعلانات', lead:'لنجهز حملة الإعلانات مع الموقع', qs:[
+  {id:'adWhen',type:'single',label:'متى تريد بدء الإعلانات',opts:[{v:'now',t:'فورًا'},{v:'before',t:'قبل رمضان'},{v:'ramadan',t:'من رمضان'},{v:'month',t:'قبل العيد بشهر'}]},
+  {id:'adWhat',type:'multi',label:'ما الذي نعلن عنه',opts:[{v:'young',t:'عجول التسمين للمربين'},{v:'eid',t:'أضاحي العيد'},{v:'year',t:'البيع طول السنة'},{v:'visit',t:'زيارة المزرعة'}]},
+  {id:'adPlat',type:'multi',label:'المنصات',opts:[{v:'fb',t:'فيسبوك'},{v:'ig',t:'إنستجرام'},{v:'tt',t:'تيك توك'},{v:'yt',t:'يوتيوب'},{v:'g',t:'جوجل'}]},
+  {id:'adArea',type:'multi',label:'المناطق المستهدفة',opts:[{v:'cairo',t:'القاهرة الكبرى'},{v:'delta',t:'الدلتا'},{v:'upper',t:'الصعيد'},{v:'abroad',t:'المصريون في الخليج'}],other:true},
+  {id:'adBudget',type:'text',label:'الميزانية الشهرية التقريبية للإعلانات',ph:'بالجنيه'},
+  {id:'adVideo',type:'single',label:'فيديوهات الإعلانات',opts:[{v:'motion',t:'فيديو موشن من التصميمات'},{v:'shoot',t:'تصوير في المزرعة'},{v:'both',t:'الاثنان'}]}
  ]},
  {id:'last', title:'آخر خطوة', qs:[
   {id:'name',type:'text',label:'اسمك',ph:'الاسم'},
@@ -210,9 +270,14 @@ function qHTML(q){
     if(c.ok===false) h+=`<textarea class="t" data-cn placeholder="اكتب التعديل">${esc(c.note||'')}</textarea>`;
   } else if(q.type==='single'||q.type==='multi'){
     const arr=q.type==='multi'?(v||[]):[v];
-    h+=`<div class="opts">`+q.opts.map(o=>`<button type="button" class="opt ${o.rec?'rec':''} ${arr.includes(o.v)?'on':''}" data-v="${o.v}">${esc(o.t)}${o.rec?'<span class="chip">إينوفا تختار</span>':''}</button>`).join('')+`</div>`;
+    h+=`<div class="opts">`+q.opts.map(o=>`<button type="button" class="opt ${o.rec?'rec':''} ${arr.includes(o.v)?'on':''}" data-v="${o.v}">${esc(o.t)}${o.rec?'':''}</button>`).join('')+`</div>`;
     if(q.type==='multi') h+=`<div class="help" style="margin-top:8px">يمكنك اختيار أكثر من إجابة</div>`;
     if(q.other) h+=`<input class="t" data-other placeholder="إضافة أخرى" value="${esc(st.a[q.id+'_other']||'')}">`;
+  } else if(q.type==='concept'){
+    h+=`<div class="cgrid">`+q.opts.map(o=>`<div class="cc ${v===o.v?'on':''}"><button type="button" class="ccb" data-v="${o.v}"><b>${esc(o.t)}</b><small>${esc(o.d)}</small></button><a class="cl noprint" href="${o.href}" target="_blank" rel="noopener">افتح التصميم</a></div>`).join('')+`</div>`;
+  } else if(q.type==='check'){
+    const arr=v||[];
+    h+=`<div class="chk">`+q.opts.map(o=>`<button type="button" class="ck ${arr.includes(o.v)?'on':''}" data-v="${o.v}"><i></i><span><b>${esc(o.t)}</b><small>${esc(o.d)}</small></span></button>`).join('')+`</div>`;
   } else if(q.type==='swatch'){
     h+=`<div class="sw">`+q.opts.map(o=>`<button type="button" class="${v===o.v?'on':''}" data-v="${o.v}"><span class="pv" style="background:${o.v}"><b>بركة المدينة</b><i></i></span><span class="lb">${esc(o.t)}</span></button>`).join('')+`</div>`;
   } else if(q.type==='text'){
@@ -226,7 +291,8 @@ function qHTML(q){
 function answered(q){
   const v=st.a[q.id];
   if(q.type==='confirm') return v && (v.ok===true || (v.ok===false));
-  if(q.type==='multi') return (v&&v.length) || st.a[q.id+'_other'];
+  if(q.type==='multi'||q.type==='check') return (v&&v.length) || st.a[q.id+'_other'];
+  if(q.type==='single' && st.a[q.id+'_other']) return true;
   return v!==undefined && v!=='';
 }
 function done(s){ return (s.qs||[]).filter(answered).length; }
@@ -234,8 +300,8 @@ function done(s){ return (s.qs||[]).filter(answered).length; }
 function fmtVal(q){
   const v=st.a[q.id];
   if(q.type==='confirm'){ if(!v) return ''; return v.ok?'صح':('يحتاج تعديل'+(v.note?' وهو '+v.note:'')); }
-  if(q.type==='single'||q.type==='swatch'){ const o=q.opts.find(o=>o.v===v); return o?o.t:''; }
-  if(q.type==='multi'){ const t=(v||[]).map(x=>(q.opts.find(o=>o.v===x)||{}).t).filter(Boolean); if(st.a[q.id+'_other']) t.push(st.a[q.id+'_other']); return t.join(' و'); }
+  if(q.type==='single'||q.type==='swatch'||q.type==='concept'){ const o=q.opts.find(o=>o.v===v); const t=[o?o.t:'']; if(st.a[q.id+'_other']) t.push(st.a[q.id+'_other']); return t.filter(Boolean).join(' و'); }
+  if(q.type==='multi'||q.type==='check'){ const t=(v||[]).map(x=>(q.opts.find(o=>o.v===x)||{}).t).filter(Boolean); if(st.a[q.id+'_other']) t.push(st.a[q.id+'_other']); return t.join(' و'); }
   return v||'';
 }
 
@@ -252,11 +318,11 @@ function render(){
       <h1>موقع المزرعة <span class="gold">باختياراتك أنت</span></h1>
       <p class="lead">بدل الرسائل والمكالمات الطويلة جهزنا لك هذه الصفحة ونعرض عليك فيها ما فهمناه ثم نسألك أسئلة باختيارات جاهزة وفي آخرها ترسل إجاباتك لنا على واتساب بضغطة واحدة.</p>
       <div class="card"><h3>كيف تعمل</h3><div class="confirm" style="margin-top:8px">
-        <div class="st"><span class="n gold">01</span><span>راجع ما فهمناه منك واضغط صح أو يحتاج تعديل</span></div>
-        <div class="st"><span class="n gold">02</span><span>اختر من الإجابات الجاهزة وإن احترت اختر رشحوا لي ونحن نختار الأنسب</span></div>
+        <div class="st"><span class="n gold">01</span><span>راجع ما فهمناه منك واضغط صح أو يحتاج تعديل ثم اختر التصميم الأقرب لك</span></div>
+        <div class="st"><span class="n gold">02</span><span>اختر من الإجابات الجاهزة أو اكتب إجابتك في المكان المخصص لها</span></div>
         <div class="st"><span class="n gold">03</span><span>راجع إجاباتك وأرسلها لنا على واتساب أو احفظها ملف</span></div></div></div>
-      <a class="btn s noprint" style="margin-top:14px" href="../option-3/ar/" target="_blank" rel="noopener">شاهد التصميم المختار قبل أن تبدأ</a>
-      <div class="note">تأخذ حوالي ربع ساعة وتحفظ إجاباتك تلقائيًا على جهازك فيمكنك الخروج والرجوع لها في أي وقت وما ملأناه مسبقًا مأخوذ من رسائلك ويمكنك تغييره.</div>
+      
+      <div class="note">تأخذ حوالي عشرين دقيقة وتحفظ إجاباتك تلقائيًا على جهازك فيمكنك الخروج والرجوع لها في أي وقت وما ملأناه مسبقًا مأخوذ من رسائلك ويمكنك تغييره.</div>
       <div class="sec-list noprint">${S.slice(1,-1).map((x,k)=>`<button type="button" data-go="${k+1}"><span class="k gold">${String(k+1).padStart(2,'0')}</span><span>${esc(x.title)}</span><span class="d ${done(x)===x.qs.length?'ok':''}">${done(x)} من ${x.qs.length}</span></button>`).join('')}</div>
     </section>`;
   } else if(s.kind==='review'){
@@ -286,8 +352,8 @@ function bind(){
     const id=card.dataset.q; const q=S[st.i].qs.find(x=>x.id===id);
     card.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{ const ok=b.dataset.c==='1'; st.a[id]={ok,note:(st.a[id]||{}).note||''}; save(); rerenderCard(card,q); });
     const cn=card.querySelector('[data-cn]'); if(cn) cn.oninput=()=>{ st.a[id].note=cn.value; save(); };
-    card.querySelectorAll('.opts [data-v],.sw [data-v]').forEach(b=>b.onclick=()=>{
-      if(q.type==='multi'){ const arr=st.a[id]||[]; const i=arr.indexOf(b.dataset.v); i<0?arr.push(b.dataset.v):arr.splice(i,1); st.a[id]=arr; }
+    card.querySelectorAll('.opts [data-v],.sw [data-v],.cgrid [data-v],.chk [data-v]').forEach(b=>b.onclick=()=>{
+      if(q.type==='multi'||q.type==='check'){ const arr=st.a[id]||[]; const i=arr.indexOf(b.dataset.v); i<0?arr.push(b.dataset.v):arr.splice(i,1); st.a[id]=arr; }
       else st.a[id]=b.dataset.v;
       save(); rerenderCard(card,q);
     });
