@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>مزرعة بركة المدينة التصميم النهائي للصفحة الرئيسية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#EEF5EA;--beige:#F6EFDF;--sun:#F8E85C;--gold:#C9A13B;--h1:#9CC77E;--h2:#4F9A63;--h3:#107054;--h4:#084818;--ink:#0C2E14;--mute:#4E6656;--white:#FFFFFF}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;font-family:'IBM Plex Sans Arabic',sans-serif;color:var(--ink);background:var(--sky);font-size:17px;line-height:1.8}
+html[lang=en] body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif}
+h1,h2,h3{font-family:'Lalezar',serif;font-weight:400;margin:0;line-height:1.15}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] h3{font-family:'Fredoka',sans-serif;font-weight:700}
+html[lang=ar] [data-l=en],html[lang=en] [data-l=ar]{display:none!important}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:4px;font:700 16px 'IBM Plex Sans Arabic',sans-serif;text-decoration:none;border:2px solid var(--h4);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn.y{background:var(--sun);color:var(--h4);box-shadow:0 4px 0 var(--h4)}
+.btn.g{background:var(--h4);color:var(--white);box-shadow:0 4px 0 #031F09}
+.btn.o{background:var(--white);color:var(--h4);box-shadow:0 4px 0 var(--h4)}
+.btn:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--h4)}
+.btn:focus-visible,.barn:focus-visible,button:focus-visible{outline:3px solid var(--h3);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.title{font-size:clamp(38px,5.4vw,68px);color:var(--h4)}
+.lead{font-size:18px;color:var(--mute);max-width:620px;margin:10px 0 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+/* header */
+header{position:fixed;inset-inline:0;top:0;z-index:30;padding:12px clamp(12px,3vw,40px);display:flex;align-items:center;gap:12px;transition:background .3s,box-shadow .3s}
+header.solid{background:var(--beige);box-shadow:0 2px 0 var(--h4)}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;background:var(--white);border:2px solid var(--h4);border-radius:6px;padding:3px 10px 3px 4px}
+.logo img{height:42px}
+.logo b{font-family:'Lalezar';font-weight:400;font-size:19px;color:var(--h4)}
+html[lang=en] .logo b{font-family:'Fredoka';font-size:17px}
+header nav{display:flex;gap:2px;background:var(--white);border:2px solid var(--h4);border-radius:6px;padding:3px;margin-inline-start:auto}
+header nav a{text-decoration:none;font-weight:600;font-size:14px;padding:7px 11px;border-radius:4px}
+header nav a:hover{background:var(--sun)}
+.lang{min-height:44px;padding:0 12px;border-radius:4px;border:2px solid var(--h4);background:var(--white);color:var(--h4);font:700 14px 'IBM Plex Sans Arabic';cursor:pointer}
+header .btn{min-height:44px;font-size:14px;padding:0 14px}
+@media(max-width:1020px){header nav{display:none}.lang{margin-inline-start:auto}}
+@media(max-width:480px){.logo b{display:none}header .btn{padding:0 10px}}
+/* hero */
+.hero{position:relative;min-height:100vh;overflow:hidden;background:#E3F0DE;padding-top:120px}
+@media(max-width:900px){.cloud{display:none}.sun{display:none}.hero{padding-top:96px}}
+.layer{position:absolute;inset-inline:0;bottom:0;will-change:transform}
+.layer>svg:first-child{display:block;width:100%}
+.cut{filter:drop-shadow(0 -8px 10px rgba(8,72,24,.22))}
+.sun{position:absolute;top:14vh;left:6vw;width:min(26vw,300px);aspect-ratio:1;border-radius:50%;background:var(--sun);box-shadow:0 0 0 20px rgba(248,232,92,.28)}
+.cloud{position:absolute;height:30px;background:var(--white);border-radius:40px;animation:drift 60s linear infinite}
+.cloud:before,.cloud:after{content:'';position:absolute;background:var(--white);border-radius:50%}
+.cloud:before{width:40px;height:40px;top:-20px;right:20px}.cloud:after{width:26px;height:26px;top:-12px;right:54px}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-60vw)}}
+.anim{position:absolute;color:var(--white);fill:currentColor}
+.anim.dk{color:var(--h4)}
+.hgrid{position:relative;z-index:6;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;min-height:calc(100vh - 190px);padding-bottom:30vh}
+@media(max-width:900px){.hgrid{grid-template-columns:1fr;padding-bottom:26vh;gap:26px}}
+.hero h1{font-size:clamp(48px,7.6vw,104px);color:var(--h4)}
+.slogan{display:inline-flex;gap:14px;margin-top:6px;font-weight:700;color:var(--h3);font-size:20px}
+.slogan i{width:8px;height:8px;background:var(--gold);border-radius:50%;align-self:center}
+.hero p{font-size:clamp(17px,1.8vw,20px);font-weight:500;max-width:520px;margin:12px 0 24px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.pframe{position:relative;background:var(--white);border:2px solid var(--h4);border-radius:6px;padding:12px 12px 48px;box-shadow:10px 10px 0 var(--h2);transform:rotate(-2deg)}
+.slides{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:3px;background:var(--h4)}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease,transform 7s linear;transform:scale(1.06)}
+.slides img.on{opacity:1;transform:scale(1)}
+.pframe .cap{position:absolute;bottom:12px;inset-inline:16px;display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--h4);font-size:15px}
+.dots{display:flex;gap:6px}.dots b{width:10px;height:10px;border-radius:2px;background:#D5E6CF;cursor:pointer}.dots b.on{background:var(--h3)}
+.tape{position:absolute;top:-12px;right:42%;width:90px;height:24px;background:var(--sun);opacity:.9;transform:rotate(-4deg)}
+/* status */
+.status{position:relative;z-index:8;background:var(--h4);color:var(--white)}
+.status .wrap{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.st{display:flex;gap:10px;align-items:center;font-weight:600}
+.st i{width:12px;height:12px;border-radius:50%;background:#4CC38A;box-shadow:0 0 0 4px rgba(76,195,138,.25)}
+.st.off i{background:var(--gold);box-shadow:0 0 0 4px rgba(201,161,59,.25)}
+.st small{color:#BFD8C6;font-weight:500}
+/* about */
+.about{padding:110px 0;background:var(--beige)}
+.agrid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media(max-width:900px){.agrid{grid-template-columns:1fr}}
+.stack{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+@media(max-width:600px){.stack{grid-template-columns:1fr}}
+.sheet{background:var(--white);border:2px solid var(--h4);border-radius:6px;padding:22px 18px;box-shadow:6px 6px 0 var(--h2)}
+.sheet h3{font-size:34px;color:var(--h4)}
+.sheet p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.aimg{position:relative}
+.aimg img{width:100%;aspect-ratio:5/4;object-fit:cover;border:2px solid var(--h4);border-radius:6px;display:block}
+.badge{position:absolute;bottom:-18px;inset-inline-start:-14px;background:var(--sun);border:2px solid var(--h4);border-radius:6px;padding:10px 16px;font-weight:700;color:var(--h4);box-shadow:0 4px 0 var(--h4)}
+/* barns */
+.doors{padding:110px 0 120px;background:var(--h4);color:var(--white)}
+.doors .title{color:var(--sun)}.doors .lead{color:#CFE6D4}
+.barns{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+@media(max-width:820px){.barns{grid-template-columns:1fr;gap:70px}}
+.barn{position:relative;perspective:1400px;cursor:pointer}
+.roof{height:80px;background:var(--h3);clip-path:polygon(50% 0,100% 100%,0 100%);margin:0 -16px;position:relative}
+.roof:after{content:'';position:absolute;inset:auto 0 0 0;height:12px;background:var(--sun)}
+.frame{position:relative;height:430px;border:12px solid var(--h3);border-top:0;background:#062F11;overflow:hidden}
+.inside{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end}
+.inside img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.inside .shade{position:absolute;inset:0;background:rgba(4,36,12,.55)}
+.inside .txt{position:relative;padding:24px}
+.inside h3{font-size:40px;color:var(--sun)}
+.inside ul{list-style:none;margin:8px 0 16px;padding:0;display:grid;gap:4px;font-size:16px}
+.inside li{display:flex;gap:10px;align-items:center}
+.inside li:before{content:'';width:9px;height:9px;background:var(--sun);border-radius:2px;flex:none}
+.door{position:absolute;top:0;bottom:0;width:50%;background:var(--h2);transition:transform .9s cubic-bezier(.6,.05,.25,1);box-shadow:inset 0 0 0 9px #3D8452;z-index:2}
+.door svg{position:absolute;inset:9px;width:calc(100% - 18px);height:calc(100% - 18px)}
+.door.r{right:0;transform-origin:right center}.door.l{left:0;transform-origin:left center}
+.door .knob{position:absolute;top:50%;width:12px;height:38px;background:var(--sun);border-radius:3px;border:2px solid var(--h4)}
+.door.r .knob{left:14px}.door.l .knob{right:14px}
+.dlbl{position:absolute;inset:0;z-index:3;pointer-events:none;display:flex;align-items:center;justify-content:center;font-family:'Lalezar';font-size:58px;color:var(--white);text-shadow:0 4px 0 var(--h4);transition:opacity .4s}
+html[lang=en] .dlbl{font-family:'Fredoka'}
+.barn.open .door.r{transform:rotateY(-105deg)}.barn.open .door.l{transform:rotateY(105deg)}.barn.open .dlbl{opacity:0}
+@media(hover:hover){.barn:hover .door.r{transform:rotateY(-105deg)}.barn:hover .door.l{transform:rotateY(105deg)}.barn:hover .dlbl{opacity:0}}
+.tap{text-align:center;font-size:14px;color:#BFD8C6;margin-top:12px}
+/* tracks */
+.tracks{padding:110px 0;background:var(--sky)}
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+@media(max-width:860px){.tgrid{grid-template-columns:1fr}}
+.track{background:var(--white);border:2px solid var(--h4);border-radius:6px;box-shadow:8px 8px 0 var(--h4);overflow:hidden;display:flex;flex-direction:column}
+.track .top{padding:22px 24px;display:flex;justify-content:space-between;gap:14px;align-items:flex-start;border-bottom:2px dashed var(--h4)}
+.track h3{font-size:36px;color:var(--h4)}
+.pill{flex:none;font-size:13px;font-weight:700;padding:4px 10px;border-radius:4px;border:2px solid var(--h4)}
+.pill.on{background:#D7F2E2;color:var(--h4)}.pill.off{background:var(--beige);color:#6B5400}
+.track .body{padding:20px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.track ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.track li{display:flex;gap:10px;align-items:flex-start}
+.track li:before{content:'';width:9px;height:9px;margin-top:10px;background:var(--h3);border-radius:2px;flex:none}
+.track .btn{margin-top:auto;align-self:flex-start}
+.track.eid{background:var(--sun)}
+.note{font-size:14px;color:var(--mute)}
+/* steps */
+.steps{padding:110px 0 120px;background:var(--beige)}
+.lane{position:relative;padding-top:86px}
+.rail{position:absolute;top:56px;inset-inline:0;height:10px;background:repeating-linear-gradient(90deg,var(--h3) 0 36px,transparent 36px 58px);border-radius:3px}
+.walker{position:absolute;top:0;right:0;width:78px;height:78px;color:var(--h4);transition:right .3s linear}
+html[dir=ltr] .walker{right:auto;left:0;transform:scaleX(-1);transition:left .3s linear}
+.walker svg{width:100%;height:100%;fill:currentColor}
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:860px){.sgrid{grid-template-columns:1fr 1fr}}
+.step{background:var(--white);border:2px solid var(--h4);border-radius:6px;padding:18px;transition:background .3s,transform .3s}
+.step.lit{background:var(--sun);transform:translateY(-4px)}
+.step b{display:block;font-family:'Lalezar';font-size:40px;line-height:1;color:var(--h3)}
+html[lang=en] .step b{font-family:'Fredoka'}
+.step h3{font-size:24px;margin:8px 0 4px;color:var(--h4)}
+.step p{margin:0;font-size:15px;color:var(--mute)}
+.warn{margin-top:26px;display:flex;gap:12px;align-items:flex-start;background:var(--white);border:2px solid var(--h4);border-radius:6px;padding:14px 16px;font-size:15px}
+.warn i{flex:none;width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--white);font-style:normal;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+/* available */
+.avail{padding:110px 0;background:var(--sky)}
+.agrid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:860px){.agrid3{grid-template-columns:1fr}}
+.card{background:var(--white);border:2px solid var(--h4);border-radius:6px;overflow:hidden;box-shadow:6px 6px 0 var(--h2)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-bottom:2px solid var(--h4)}
+.card .c{padding:16px 18px 20px}
+.card h3{font-size:28px;color:var(--h4)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:10px 0 14px;font-size:15px}
+.kv dt{color:var(--mute)}.kv dd{margin:0;font-weight:700}
+.card .btn{width:100%}
+.ph{display:inline-block;font-size:12px;background:var(--beige);border:1px dashed var(--gold);padding:1px 8px;border-radius:3px;color:#6B5400}
+/* gallery */
+.gal{padding:110px 0;background:var(--h4);color:var(--white)}
+.gal .title{color:var(--sun)}.gal .lead{color:#CFE6D4}
+.ggrid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:14px}
+.ggrid>*{border:2px solid var(--sun);border-radius:6px;overflow:hidden;position:relative;background:#062F11}
+.ggrid img,.ggrid video{width:100%;height:100%;object-fit:cover;display:block}
+.ggrid .tall{grid-row:span 2}.ggrid .wide{grid-column:span 2}
+.ggrid span{position:absolute;bottom:8px;inset-inline-start:8px;background:var(--sun);color:var(--h4);font-size:13px;font-weight:700;padding:2px 8px;border-radius:3px}
+@media(max-width:760px){.ggrid{grid-template-columns:1fr 1fr;grid-auto-rows:160px}.ggrid .wide{grid-column:span 2}}
+/* info series */
+.info{padding:110px 0;background:var(--beige)}
+.igrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:860px){.igrid{grid-template-columns:1fr 1fr}}
+.ep{background:var(--white);border:2px solid var(--h4);border-radius:6px;overflow:hidden}
+.ep .cover{aspect-ratio:9/12;background:var(--h3);display:flex;flex-direction:column;justify-content:space-between;padding:14px;color:var(--white)}
+.ep .cover b{font-family:'Lalezar';font-size:30px;color:var(--sun);line-height:1}
+html[lang=en] .ep .cover b{font-family:'Fredoka'}
+.ep .play{width:48px;height:48px;border-radius:50%;background:var(--sun);border:2px solid var(--h4);display:flex;align-items:center;justify-content:center;align-self:flex-end}
+.ep .play:after{content:'';border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent var(--h4);margin-left:4px}
+.ep p{margin:0;padding:12px 14px;font-weight:600;font-size:15px}
+/* tools */
+.tools{padding:90px 0;background:var(--sky)}
+.tlist{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:760px){.tlist{grid-template-columns:1fr}}
+.tool{display:flex;gap:14px;align-items:center;text-decoration:none;background:var(--white);border:2px solid var(--h4);border-radius:6px;padding:16px;box-shadow:4px 4px 0 var(--h4)}
+.tool i{flex:none;width:52px;height:52px;border-radius:6px;background:var(--sun);border:2px solid var(--h4);display:flex;align-items:center;justify-content:center}
+.tool i svg{width:30px;height:30px;stroke:var(--h4);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tool b{display:block;font-size:17px}.tool small{color:var(--mute)}
+/* contact */
+footer{background:var(--h4);color:var(--white);padding:0 0 30px}
+footer .hills svg{display:block;width:100%;height:auto;background:var(--sky)}
+.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:34px;padding-top:24px}
+@media(max-width:820px){.fgrid{grid-template-columns:1fr}}
+footer h2{font-size:46px;color:var(--sun)}
+footer p{margin:6px 0}
+footer .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+footer small{display:block;margin-top:34px;color:#8FB79A;font-size:12px}
+/* takbir welcome */
+.welcome{position:fixed;inset:0;z-index:100;background:rgba(6,42,24,.86);display:flex;align-items:center;justify-content:center;padding:20px}
+.welcome.hide{display:none}
+.wbox{background:var(--beige);border:2px solid var(--h4);border-radius:8px;box-shadow:0 8px 0 var(--h4);max-width:420px;width:100%;padding:28px 24px;text-align:center}
+.wbox img{width:120px}
+.wbox h2{font-size:34px;color:var(--h4);margin:6px 0}
+.wbox p{color:var(--mute);margin:0 0 18px}
+.wbox .btn{width:100%;margin-top:10px}
+.wbox .lang{margin-top:14px}
+.mute{position:fixed;z-index:40;bottom:16px;left:16px;display:none;align-items:center;gap:10px;background:var(--h4);color:var(--white);border:2px solid var(--sun);border-radius:4px;padding:9px 14px;font:700 14px 'IBM Plex Sans Arabic';cursor:pointer}
+.mute.show{display:flex}
+.mute .bars{display:flex;gap:3px;align-items:flex-end;height:16px}.mute .bars i{width:3px;background:var(--sun);height:5px;border-radius:1px}
+.mute.on .bars i{animation:eq .9s ease-in-out infinite}.mute.on .bars i:nth-child(2){animation-delay:.2s}.mute.on .bars i:nth-child(3){animation-delay:.4s}
+@keyframes eq{50%{height:16px}}
+.dhikr{position:fixed;z-index:39;bottom:20px;right:50%;transform:translateX(50%);font-family:'Lalezar';font-size:22px;color:var(--h3);opacity:0;transition:opacity 1.6s;pointer-events:none;text-shadow:0 0 12px var(--white)}
+.dhikr.on{opacity:.75}
+.concept{position:fixed;z-index:39;top:auto;bottom:16px;right:16px;background:var(--sun);color:var(--h4);border:2px solid var(--h4);border-radius:4px;padding:3px 10px;font-size:12px;font-weight:700}
+@media(max-width:700px){.concept{font-size:11px;bottom:18px}.dhikr{bottom:70px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="gi-cow" viewBox="0 0 512 512"><path fill="currentColor" d="M468.958 108.958c-27.507 2.08-48.997 7.94-71.375 22.572c-5.333-2.214-12.62-17.738-16-16c-11.82 6.08-14.892 19.555-4.916 32.817l-59.084 9.916c-24.776 3.341-49.567 4.838-74.187 5.334c1.326 3.832 2.96 7.636 4.812 10.05c5.219 6.802 20.323 6.21 21.07 14.75c1.935 22.098-24.876 47.415-47.056 47.057c-15.401-.248-17.017-28.762-31.604-33.713c-19.097-6.482-41.62 18.77-59.699 9.832c-15.267-7.547-24.992-39.8-27.836-50.41c-10.213-.127-20.327-.142-30.316.035c-12.564.366-22.902 5.645-29.408 14.239c-8.676 11.458-11.652 26.658-13.254 42.925c-1.78 18.057 6.147 53.007 5.517 70.282c-.504 13.85-7.493 11.87-11.912 18.888c-13.52 21.47 8.894 20.83 17.014 5.56c12.482-23.473 4.253-63.11 7.195-92.974c1.855-35.76 10.597-23.937 15.664-24.588c-4.2 13.065-6.21 30.962-7 51.334c6.895-2.342 36.498-11.6 42.73-.174c6.872 12.598-27.802 22.016-23.878 35.819c2.464 8.666 22.95 2.378 24.582 11.238c3.322 18.035-32.13 38.713-42.236 44.209c.812 23.329 1.564 45.567 1.238 65.086H88.91c-4.234-16.543-12.038-49.944-4.06-55.084c21.425-18.091 29.836-37.484 42.732-56.428c8.755 2.556 16.92 4.787 24.782 6.672c3.553.972 7.244 1.771 10.984 2.44c24.859 4.967 61.553 5.678 90.783-.172c3.76 34.12 7.263 68.452 4.602 102.572h28.957c-12.375-26.902-4.263-65.044 13.892-86.27l44.934-33.462c24.881-16.384 42.93-37.996 55.982-63.38c30.402 3.413 57.086 3.29 77.192-.786l12.84-19.55c-24.257-17.857-43.3-36.585-62.948-58.13c10.063-14.533 25.027-22.765 39.375-32.506zm-39.375 54.572a8 8 0 1 1 0 16a8 8 0 0 1 0-16M366.2 183.481c5.029 9.822-26.17 10.808-24.933 21.772c.998 8.847 22.204 3.839 23.53 12.643c3.818 25.373-28.44 53.805-54.08 54.78c-14.262.544-34.902-14.06-32.308-28.093c2.605-14.092 34.551-1.657 40.383-14.748c4.724-10.603-18.352-22.01-12.992-32.307c6.264-12.032 30.364-22.553 41.934-22.646s15.606 3.347 18.466 8.6zm-26.585 126.346l-34.707 23.96l6.464 69.255h34.414c-11.783-22.454-15.58-55.506-6.171-93.215m-204.561 1.41c-6.047 12.184-14.147 21.97-22.174 31.242c5.97 3.235 11.648 5.414 17.154 6.614c11.218 2.443 21.636.333 29.948-4.408c10.056-5.737 17.521-14.452 24.115-23.368c-14.615-.869-32.96-2.962-49.043-10.08m24.252 52c-8.737 2.585-17.452 3.7-25.566 2.96c5.167 12.624 10.45 24.152 15.824 36.845h28.306c-10.393-18.48-16.148-29.285-18.564-39.805"/></symbol><symbol id="gi-sheep" viewBox="0 0 512 512"><path fill="currentColor" d="M392.8 107.5c9.3 5.3 25.8 9.3 40 9.2c7.7-.1 14.6-1.2 19.5-3.2c5-1.8 6.9-4.9 8.9-8.8c-9.2-6.08-22.1-12.27-31.8-12.87c-14.9.53-28.8 8.13-36.6 15.67m-253 20.2c-1.7 5.5-7.9 8.1-13 5.4c-26.5-14.5-50.46-6.9-67.71 8.7c-35.93 32.6-45.13 87.3-32.47 145.7c7.31 33.6 18.99 53 41.29 62.8c0 .1.1.1.15.1c2.22 1 4.21 1.9 6.09 2.8l4.61-22c1.02-4.9 5.8-8 10.66-7s7.98 5.8 6.96 10.7l-23.5 112c4.79 7.2 16.4 1.2 21.3-1.2l38.12-106.5c10.8-9.4 21.2-19 28.7-29.2c6.6-9.1 10.4-18.4 10.6-23.5c.2-5 4.4-8.9 9.4-8.7s9 4.6 8.6 9.6c-.6 11.2-6.2 22.4-14 33.2c-7.3 10-16.7 19.6-27.2 27.2l-3.3 8.9c6.9 8.7 13.4 13.8 19.6 16.8c8.8 4.1 17.7 4.6 28.5 3.3c16.4-1.9 34.6-12.9 43.5-37.2c2.8-7.7 13.6-8 16.8-.5c7.7 21.2 36.1 32.6 55.1 24l-3.9-23.3c-.8-4.9 2.5-9.6 7.4-10.4c4.9-.9 9.6 2.5 10.4 7.4l17.6 105.9c9.2 6.3 14.5 2.4 19.9-4.4l-13.8-114.4c-.7-5.3 3.3-10 8.6-10.2c4.8-.2 8.8 3.3 9.3 8l4.3 35.7c5.1-1.2 9.1-2.5 12.4-5c4.3-3.2 8.5-8.7 12.1-21.5c1.7-6 9-8.5 14.1-4.7c13.6 8.3 27.4-1.8 35.6-12.2c12.9-16.5 14.7-42.4 13.2-69.2q-3.15.45-6.3.6c-8.8.5-17.9-.9-25.7-4.4c-12.4-7-22-18.4-28.2-28.9c-3.9-6.8-7.3-13.7-10.5-20c-5.4 9.9-11 23.1-19.2 25c-12.5 2.1-23.9-3.7-29.8-12.7c-5.9-8.9-7.4-20.2-4.8-31.1c2.7-11.7 9.8-38.3 22.6-56.1c2.2-2.9 4.5-5.3 6.8-7.4c-7.5-3.1-16.2-3.8-22.9-3.8c-5.8 0-13.5 1.8-19.7 5c-6.2 3.3-10.7 7.8-12.2 11.8c-3.2 8.5-15.5 7.5-17.3-1.3c-3.8-22.78-53.9-17.8-65.6 2c-3.8 7-14.1 5.9-16.5-1.7c-8.1-22.61-62.7-21.3-66.7 5.9m345-1.5c1.7 16.4 3.5 32.2 4.2 45.6c1.8 6.5 6 18.9 8.7 7.3c.9-4.1.8-11-.4-18.6c-.1-7.1-14.5-47.3-12.5-34.3m-112.7-2.5c-11.9 15-19.2 37.4-23.3 53.7c-.6 5.8-.6 12.6 2.3 17.1c2.3 3.4 4.8 5.2 9.4 5c5.8-9.4 12.1-19.8 15.6-28.2c-1.2-7.9-2.8-19.9-3.6-31.4c-.4-5.8-.6-11.2-.4-16.2m94.4 2.4c-2.4 1.6-4.8 3.1-7.5 4.1c-7.8 3.2-16.8 4.4-26 4.5c-14.8.1-30.2-2.7-42.9-8.4c0 3.6.1 7.7.4 12.3c.9 12.6 3 27.2 4 33.5c10.5 16.6 19.9 44.4 36.8 52.5c5.8 2 11.9 3.1 17.2 2.9c6-.4 10.6-2.6 11.5-3.7c3.5-8 5.9-15.2 7.3-22.3c2.1-10.9 3.4-23.3 3.6-31.6c.3-6.4-.6-13.3-1.1-18.7c-1.4 4.1-5.7 6.6-10 5.9s-7.5-4.4-7.5-8.8c0-5.1 4.2-9.2 9.3-9c3 0 5.8 1.7 7.4 4.3c-.9-6.1-1.4-12-2.5-17.5m-58.3 16.5c4.9.2 8.7 4.2 8.7 9c0 5-4 9-9 9c-4.9 0-9-4-9-9s4.2-9.1 9.3-9m47.5 48.3c3.7-.1 6.5 1.9 6.5 6.2c0 7.8-5.8 15-12.7 19l-1-23.1c2.5-1.4 5-2.1 7.2-2.1m-24.1 2c1.8-.1 3.9.4 5.8 1.3l3.8 22.5c-6-3.7-15.4-3.6-16.5-16.1c-.5-5.2 2.8-7.7 6.9-7.7m-30.9 164.2c-3.7 5.1-7.6 9.1-12.6 12.1l16.6 62c7.6 1.5 15.9 1 19.2-5.1zm-241.2 33.7l1.5 46.8c7.9 7.9 12.9 4.8 19.7-3l-3.7-39.5c-6.3-.9-12.6-2.2-17.5-4.3"/></symbol><symbol id="gi-goat" viewBox="0 0 512 512"><path fill="currentColor" d="m273 459l7.79-20l6.21 20l5.79-23.33l-4.25-48c-7.76 7.94-17.54 17.85-29.74 30.27zm38.5-380.86a115 115 0 0 0-21.13-19.6c-17.315-11.88-35.418-18.913-55.08-22.14c-18.751-3.067-37.99-2.743-56.33.12A204 204 0 0 0 133 49.42a184 184 0 0 0-29.62 15.36c-12.304 8.597-10.431 6.828.95 1.82a179.6 179.6 0 0 1 30.9-10c50.427-4.832 98.41-7.579 134.17 27.17a80 80 0 0 1 12.28 16c4.714 8.06 7.805 16.877 9.66 25.59l45.69 2.84c-5.032-17.752-15.256-37.574-25.53-50.06m50.05 26.63c-8.531-13.217-18.495-25.428-29.66-34.88a78.2 78.2 0 0 0-15.79-10.38c2.67 2.68 5.22 5.45 7.61 8.32a138 138 0 0 1 9.13 12.11l.1.14l.09.14c9.772 15.14 17.164 33.862 20.78 49.15l22.19 1.3a254 254 0 0 0-14.43-25.91zm29.89 43l70 179.4l-11.82 28.37l-65.77-37.94l-8 13.86l67.56 39l-4.327 5.754L394.12 372l-65.33-31.47a42.4 42.4 0 0 0-9.29-1.43c-5.71 0-9.52 2.06-12.71 6.62c-2.53 3.61-78.5 80.52-147.64 150.28H16V243.73l92.85 3.85l96.61-33.26l10.13-11a214.7 214.7 0 0 1 38 24.27a18.57 18.57 0 0 0 11.61 3.93c13.792-1.574 22.025-9.12 32.83-17.83c-3.267-21.244-6.724-43.71-9.56-62.1q-9.694-3.232-19.39-6.46l4.39-4.78zm-37.25 65.02c-4.024-14.705-20.114-19.427-30.58-18.14c-3.073.432-6.167 1.427-8.77 2.68c.868 3.09 2.17 7.87 3.79 10.35c6.527 9.211 17.348 13.898 27.64 12.51c3.967-.672 8.94-3.676 7.92-7.4m61.63 105.47l19 20l11.6-11l-19-20zM475 172.99s-40.54-27.8-57-1.2l11.25 28.83zM294 382.05l13.4 22.28l-.4-35.64c-3.29 3.45-7.53 7.82-12.95 13.36zm-30.6-167c5.858 1.872 17.61-6.048 17.33-8.01l-6.67-43.33l-28-9.31c-17.65-2.861-58.224-4.989-67.27 9.28c39.596 39.732 39.526 16.87 84.61 51.37m127.08 172.89c-15.313-7.704-30.838-14.996-46.28-22.44c5.153 29.387 10.895 58.672 15.75 88.11l25.26 37.33l-2.6-34L400 469.61v-28.67l10.19-41.95l6.67-11.05z"/></symbol><symbol id="gi-barn" viewBox="0 0 512 512"><path fill="currentColor" d="M256 23.38L89.844 89.845l-64.9 162.254l14.85 5.943q30.467-76.15 60.93-152.304l1.432-3.58L256 40.616l153.844 61.54l1.43 3.58l60.93 152.305l14.853-5.942l-64.9-162.254zm0 36.624l-139.996 55.998L72.8 224h.2v263h78V329h-39v-18h297v176h30V224h.2l-43.204-107.998zM151 135h210v114H151zm23.563 18L199 201.873V153zM313 153v48.873L337.438 153zm-144 29.127V231h24.438zm174 0L318.562 231H343zm-98.73 18.69c-1.207-.02-2.31.02-3.288.128c-2.823.31-10.76 3.708-16.86 7.3a147 147 0 0 0-7.122 4.484V231h78v-16.97a282 282 0 0 0-17.578-6.368c-11.206-3.63-24.71-6.71-33.152-6.846zM160 263h192v18H160zm15.16 66L208 389.205L240.84 329zm144 0L352 389.205L384.84 329zM169 355.295v105.41L197.748 408zm78 0L218.252 408L247 460.705zm66 0v105.41L341.748 408zm78 0L362.252 408L391 460.705zm-183 71.5L175.16 487h65.68zm144 0L319.16 487h65.68z"/></symbol><symbol id="gi-windmill" viewBox="0 0 512 512"><path fill="currentColor" d="M161.188 22L102.25 41.656L230.063 169.47l.843-.845l2.406-2.406zm246.906 18L280.28 167.813l.814.812l2.406 2.406l144.25-72.124zM256 40.938l-53.97 26.968l45.657 91.344c2.727-.648 5.52-.97 8.313-.97c3.306 0 6.614.467 9.813 1.376l75.875-75.875zm-88 89.093V184h53.906c.006-.02-.005-.043 0-.063L168 130.03zm176 28.657L293.375 184H344zm-88 15.5c-4.975 0-9.94 1.908-13.78 5.75c-7.686 7.685-7.686 19.91 0 27.594c7.683 7.686 19.877 7.686 27.56 0c7.686-7.683 7.686-19.908 0-27.593c-3.84-3.842-8.805-5.75-13.78-5.75zM199.312 201l-2.875 13.594l25.094-12.563c-.08-.345-.146-.682-.218-1.03h-22zm91.375 0c-.176.856-.353 1.72-.593 2.563l29.312 29.312l-6.72-31.875H290.69zM228.5 216.47L84.25 288.562l19.656 58.937L231.72 219.687l-.814-.843zm53.438 1.56l-.844.814l-2.375 2.406L350.81 365.5l58.938-19.656zm-35.75 9.814l-66.532 66.53L139.094 487H216v-63h80v63h76.906l-22.03-104.688l-1.595.532l-6.56 2.22l-3.126-6.22l-75.28-150.625c-5.956 1.416-12.227 1.302-18.127-.376z"/></symbol><symbol id="gi-wheat" viewBox="0 0 512 512"><path fill="currentColor" d="M98.344 16.688C79.692 43.785 68.498 69.01 65.5 89.56l23.938 39.157l28.624-33.47c.868-21.213-5.49-48.677-19.718-78.563zM472.5 19.625C444.04 36.055 423.112 54 411.562 71.25l4.75 45.688L456.563 99c9.89-18.777 15.938-46.29 15.938-79.375zm-91.75 27.28c-10.153 21.036-16.8 40.84-20.156 58.314l18.375 57.686l19.78-34.25l-6.5-62.22h.03a277 277 0 0 0-11.53-19.53zM27.25 80.782c-.125 23.364 2.393 44.102 6.875 61.314L75.5 186.25l3.125-39.406L46 93.47l.03-.032a280 280 0 0 0-18.78-12.657zm132.844 10.532c-8.415 3.504-16.29 7.213-23.594 11.094l-39.25 45.97l-3.094 39.374l50.438-39.094c6.712-15.904 12.09-35.263 15.5-57.344m177.22 21.626c-24.024 58.09-16.16 97.86 7.873 108.5l21.157-36.625l-19.594-61.438a274 274 0 0 0-9.438-10.438zm146.03.218c-4.55-.028-8.97.084-13.28.28L414.935 138l-19.78 34.28l62.343-13.655c12.897-11.47 26.09-26.626 38.656-45.094c-4.358-.216-8.64-.348-12.812-.374zm-226.094 8.72c-23.24 23.238-38.832 46.003-45.53 65.655l16.436 42.907l34.22-27.75c4.695-20.704 3.436-48.856-5.126-80.812M16.406 159.06c3.28 62.77 27.482 95.31 53.75 94.594l3.344-42.22l-44.063-47a279 279 0 0 0-13.03-5.374zm143.22 11.375a272 272 0 0 0-18.5 4.563l-48.97 37.938l-3.312 41.75c26.492 7.51 57.16-20.567 70.78-84.25zm16.06 1.563c-4.36 22.935-5.65 43.762-4.374 61.5l32.688 51l10.22-38.188l-22.407-58.437h.03a277 277 0 0 0-16.155-15.875zm267.408 8.938l-60.563 13.218l-20.936 36.25c20.682 18.195 60.438 6.035 100.125-45.625a275 275 0 0 0-18.626-3.843m-138.688 25.53c-8.912 1.92-17.304 4.16-25.187 6.657l-46.97 38.03l-10.22 38.19l56.69-29.283c9.493-14.424 18.323-32.49 25.686-53.593zm155.125 25.063c-25.85 20.324-44.046 41.06-53.03 59.782l11.22 44.532l37.28-23.47c7.126-19.99 9.236-48.088 4.53-80.843zm-123.342 8.595c-34.435 77.573-59.394 159.06-62.97 253.03h18.72c3.558-90.792 27.573-169.428 61.312-245.436l-17.063-7.595zm-185.375 6.906c-8.173 62.347 9.714 98.713 35.687 102.75l10.97-40.874l-34.814-54.25a279 279 0 0 0-11.844-7.625zm221.75 24.532c-7.053 22.243-10.817 42.77-11.657 60.532l26.406 54.594L402 349.967l-15.28-60.687h.06c-4.3-5.848-9.033-11.76-14.217-17.717zm-302.47 1.532c-8.664 74.584-8.13 147.835 12.188 220.062h19.44c-20.877-70.772-21.764-143.02-13.064-217.906l-18.562-2.156zm219.47 11.094c-6.613.16-12.953.54-19.032 1.125L215.5 313.78l-10.844 40.408c24.69 12.23 59.938-9.82 84.906-70zm206.718 36.937c-9.072.844-17.664 2.052-25.78 3.594l-51.156 32.217l-14.688 36.657l59.75-22.313c11.14-13.193 22.055-30.075 31.875-50.155zm-157.31 22c-15.528 60.938-2.096 99.19 23.217 106.28l15.72-39.28l-28.094-58.03c-3.43-3-7.053-5.985-10.844-8.97zM183.25 368.72c-12.674 41.233-22.26 82.547-26.844 124.436h18.813c4.507-39.722 13.69-79.23 25.905-118.97l-17.875-5.467zm270 26.655l-58 21.688l-15.563 38.875c23.056 15.098 60.673-2.606 92.625-59.407a273 273 0 0 0-19.062-1.155zM356.5 469.03c-1.874 7.713-3.185 15.757-3.656 24.126h18.687c.45-6.686 1.55-13.206 3.126-19.687l-18.156-4.44z"/></symbol></defs></svg>
+<span class="concept"><span data-l="ar">التصميم النهائي للمراجعة</span><span data-l="en">Final design for review</span></span>
+
+<div class="welcome" id="welcome" role="dialog" aria-modal="true" aria-labelledby="wt">
+  <div class="wbox">
+    <img src="../../option-3/images/brand/logo.webp" alt="شعار مزرعة بركة المدينة">
+    <h2 id="wt"><span data-l="ar">أهلًا بك في بركة المدينة</span><span data-l="en">Welcome to Baraket El Madina</span></h2>
+    <p><span data-l="ar">ادخل الموقع مع تكبيرات العيد بصوت هادئ أو بدون صوت.</span><span data-l="en">Enter with calm Eid takbeer or without sound.</span></p>
+    <button class="btn g" id="wIn" type="button"><span data-l="ar">ادخل مع التكبيرات</span><span data-l="en">Enter with takbeer</span></button>
+    <button class="btn o" id="wOut" type="button"><span data-l="ar">ادخل بدون صوت</span><span data-l="en">Enter without sound</span></button>
+    <button class="lang" type="button" data-lang><span data-l="ar">English</span><span data-l="en">العربية</span></button>
+  </div>
+</div>
+
+<header id="hdr">
+  <a class="logo" href="#top"><img src="../../option-3/images/brand/logo.webp" alt="شعار مزرعة بركة المدينة"><b><span data-l="ar">بركة المدينة</span><span data-l="en">Baraket El Madina</span></b></a>
+  <nav aria-label="القائمة">
+    <a href="#about"><span data-l="ar">من نحن</span><span data-l="en">About</span></a>
+    <a href="#doors"><span data-l="ar">العجول والأغنام</span><span data-l="en">Calves and sheep</span></a>
+    <a href="#tracks"><span data-l="ar">البيع والحجز</span><span data-l="en">Orders</span></a>
+    <a href="#gallery"><span data-l="ar">المعرض</span><span data-l="en">Gallery</span></a>
+    <a href="#info"><span data-l="ar">معلومة تفرق</span><span data-l="en">Good to know</span></a>
+    <a href="#contact"><span data-l="ar">تواصل</span><span data-l="en">Contact</span></a>
+  </nav>
+  <button class="lang" type="button" data-lang><span data-l="ar">EN</span><span data-l="en">ع</span></button>
+  <a class="btn y" href="https://wa.me/201002602285"><span data-l="ar">واتساب</span><span data-l="en">WhatsApp</span></a>
+</header>
+
+<section class="hero" id="top">
+  <div class="sun" data-depth="0.04"></div>
+  <div class="cloud" style="top:18vh;right:30vw;width:110px"></div>
+  <div class="cloud" style="top:28vh;right:8vw;width:80px;animation-duration:80s"></div>
+  <div class="layer cut" data-depth="0.08" style="bottom:110px">
+    <svg viewBox="0 0 1440 420" preserveAspectRatio="none" style="height:40vh"><path d="M0 230C160 150 300 120 470 170S760 250 940 170 1260 90 1440 150V420H0Z" fill="#9CC77E"/></svg>
+    <svg class="anim dk" style="bottom:40%;right:86%;width:100px;height:100px"><use href="#gi-barn"/></svg>
+    <svg class="anim dk" style="bottom:44%;right:70%;width:80px;height:80px"><use href="#gi-windmill"/></svg>
+  </div>
+  <div class="layer cut" data-depth="0.14" style="bottom:56px">
+    <svg viewBox="0 0 1440 380" preserveAspectRatio="none" style="height:32vh"><path d="M0 170C200 250 360 120 560 160S900 280 1100 200 1340 140 1440 190V380H0Z" fill="#4F9A63"/></svg>
+    <svg class="anim" style="bottom:46%;right:58%;width:64px;height:64px"><use href="#gi-sheep"/></svg>
+    <svg class="anim" style="bottom:47%;right:52%;width:48px;height:48px"><use href="#gi-sheep"/></svg>
+  </div>
+  <div class="layer cut" data-depth="0.22" style="bottom:0">
+    <svg viewBox="0 0 1440 320" preserveAspectRatio="none" style="height:24vh"><path d="M0 120C240 40 420 160 680 110S1100 20 1440 100V320H0Z" fill="#107054"/></svg>
+    <svg class="anim dk" style="bottom:52%;right:12%;width:130px;height:130px"><use href="#gi-cow"/></svg>
+    <svg class="anim" style="bottom:50%;right:82%;width:54px;height:54px;color:#F8E85C"><use href="#gi-wheat"/></svg>
+  </div>
+  <div class="wrap hgrid">
+    <div>
+      <h1><span data-l="ar">مزرعة بركة المدينة</span><span data-l="en">Baraket El Madina Farm</span></h1>
+      <div class="slogan"><span data-l="ar">ثقة</span><span data-l="en">Trust</span><i></i><span data-l="ar">جودة</span><span data-l="en">Quality</span><i></i><span data-l="ar">أمانة</span><span data-l="en">Honesty</span></div>
+      <p><span data-l="ar">نربي ونسمن العجول والأغنام في العبور ونسلمها لك قائمة أو مذبوحة ومجهزة طوال العام وفي موسم الأضاحي.</span><span data-l="en">We raise and fatten calves and sheep in El Obour and deliver them live or butchered and packed all year and in the Eid season.</span></p>
+      <div class="cta"><a class="btn y" href="#avail"><span data-l="ar">تصفح المتاح للبيع</span><span data-l="en">See what is available</span></a><a class="btn o" href="#about"><span data-l="ar">تعرف على المزرعة</span><span data-l="en">About the farm</span></a></div>
+    </div>
+    <div class="pframe">
+      <span class="tape"></span>
+      <div class="slides" id="slides">
+        <img class="on" src="../../option-3/images/stock/px-29831899.webp" alt="العجول في المزرعة">
+        <img src="../../option-3/images/stock/px-12851113.webp" alt="الأغنام في المزرعة">
+        <img src="../../option-3/images/stock/px-13223620.webp" alt="وقت العلف">
+        <img src="../../option-3/images/stock/px-14789324.webp" alt="رعاية الأغنام">
+      </div>
+      <div class="cap"><span id="capT"></span><span class="dots" id="dots"></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="status" id="status">
+  <div class="wrap">
+    <div class="st"><i></i><span data-l="ar">خدمة البيع والقطعيات طوال العام متاحة الآن</span><span data-l="en">Year round butchery service is open now</span></div>
+    <div class="st off"><i></i><span data-l="ar">حجز الأضاحي يفتح مع إعلان أسعار الموسم</span><span data-l="en">Eid booking opens when season prices are announced</span></div>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <div class="wrap agrid">
+    <div>
+      <h2 class="title"><span data-l="ar">مزرعة تعرفها قبل أن تشتري منها</span><span data-l="en">A farm you know before you buy</span></h2>
+      <p class="lead"><span data-l="ar">مزرعة بركة المدينة متخصصة في تربية وتسمين الماشية والأغنام. نبدأ باختيار الحيوانات المناسبة ثم الرعاية والتغذية والمتابعة الصحية حتى تجهيزها للبيع بأفضل مستوى من الجودة.</span><span data-l="en">Baraket El Madina raises and fattens cattle and sheep. We start by choosing the right animals then feed them and follow their health until they are ready for sale at the best quality.</span></p>
+      <div class="stack">
+        <div class="sheet"><h3><span data-l="ar">ثقة</span><span data-l="en">Trust</span></h3><p><span data-l="ar">زيارة المزرعة متاحة بموعد مسبق.</span><span data-l="en">Farm visits by appointment.</span></p></div>
+        <div class="sheet"><h3><span data-l="ar">جودة</span><span data-l="en">Quality</span></h3><p><span data-l="ar">تغذية سليمة وزيارات بيطرية دورية وتحصينات في مواعيدها.</span><span data-l="en">Sound feed with regular vet visits and on time vaccines.</span></p></div>
+        <div class="sheet"><h3><span data-l="ar">أمانة</span><span data-l="en">Honesty</span></h3><p><span data-l="ar">الوزن الحقيقي والسعر الواضح قبل الحجز.</span><span data-l="en">Real weight and a clear price before booking.</span></p></div>
+      </div>
+    </div>
+    <div class="aimg"><img src="../../option-3/images/stock/px-29831897.webp" alt="تغذية العجول"><span class="badge"><span data-l="ar">في العبور منذ 2020</span><span data-l="en">In El Obour since 2020</span></span></div>
+  </div>
+</section>
+
+<section class="doors" id="doors">
+  <div class="wrap">
+    <div class="head"><h2 class="title"><span data-l="ar">افتح باب الحظيرة</span><span data-l="en">Open the barn door</span></h2><p class="lead"><span data-l="ar">اضغط على الباب لترى ما نربيه وما هو متاح الآن.</span><span data-l="en">Tap a door to see what we raise and what is available now.</span></p></div>
+    <div class="barns">
+      <div>
+        <div class="barn" tabindex="0" role="button" aria-label="العجول">
+          <div class="roof"></div>
+          <div class="frame">
+            <div class="inside"><img src="../../option-3/images/stock/px-8438552.webp" alt="العجول"><div class="shade"></div>
+              <div class="txt"><h3><span data-l="ar">العجول</span><span data-l="en">Calves</span></h3>
+                <ul><li><span data-l="ar">عجول بلدي للتسمين والأضاحي</span><span data-l="en">Baladi calves for fattening and Eid</span></li><li><span data-l="ar">عجول تسمين للمربين بعد دورة من ثلاثة إلى أربعة أشهر</span><span data-l="en">Fattening calves for breeders after a three to four month cycle</span></li><li><span data-l="ar">جزارة وقطعيات معبأة ومغلفة</span><span data-l="en">Butchery with packed cuts</span></li></ul>
+                <a class="btn y" href="#avail"><span data-l="ar">المتاح من العجول</span><span data-l="en">Available calves</span></a></div></div>
+            <div class="door r"><svg viewBox="0 0 100 200" preserveAspectRatio="none"><path d="M4 4L96 196M96 4L4 196" stroke="#3D8452" stroke-width="8" fill="none"/></svg><span class="knob"></span></div>
+            <div class="door l"><svg viewBox="0 0 100 200" preserveAspectRatio="none"><path d="M4 4L96 196M96 4L4 196" stroke="#3D8452" stroke-width="8" fill="none"/></svg><span class="knob"></span></div>
+            <div class="dlbl"><span data-l="ar">العجول</span><span data-l="en">Calves</span></div>
+          </div>
+        </div>
+        <p class="tap"><span data-l="ar">اضغط على الباب لفتحه</span><span data-l="en">Tap the door to open it</span></p>
+      </div>
+      <div>
+        <div class="barn" tabindex="0" role="button" aria-label="الأغنام">
+          <div class="roof"></div>
+          <div class="frame">
+            <div class="inside"><img src="../../option-3/images/stock/px-11737928.webp" alt="الأغنام"><div class="shade"></div>
+              <div class="txt"><h3><span data-l="ar">الأغنام</span><span data-l="en">Sheep</span></h3>
+                <ul><li><span data-l="ar">خراف برقي</span><span data-l="en">Barki sheep</span></li><li><span data-l="ar">ماعز في موسم الأضحى فقط</span><span data-l="en">Goats in the Eid season only</span></li><li><span data-l="ar">فخذ سليم وكتف سليم والباقي كيلوهات في العيد</span><span data-l="en">Whole leg and shoulder with the rest in kilos at Eid</span></li></ul>
+                <a class="btn y" href="#avail"><span data-l="ar">المتاح من الأغنام</span><span data-l="en">Available sheep</span></a></div></div>
+            <div class="door r"><svg viewBox="0 0 100 200" preserveAspectRatio="none"><path d="M4 4L96 196M96 4L4 196" stroke="#3D8452" stroke-width="8" fill="none"/></svg><span class="knob"></span></div>
+            <div class="door l"><svg viewBox="0 0 100 200" preserveAspectRatio="none"><path d="M4 4L96 196M96 4L4 196" stroke="#3D8452" stroke-width="8" fill="none"/></svg><span class="knob"></span></div>
+            <div class="dlbl"><span data-l="ar">الأغنام</span><span data-l="en">Sheep</span></div>
+          </div>
+        </div>
+        <p class="tap"><span data-l="ar">اضغط على الباب لفتحه</span><span data-l="en">Tap the door to open it</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tracks" id="tracks">
+  <div class="wrap">
+    <div class="head"><h2 class="title"><span data-l="ar">طريقتان للشراء</span><span data-l="en">Two ways to buy</span></h2><p class="lead"><span data-l="ar">البيع والقطعيات طوال العام شيء وموسم الأضاحي شيء آخر ولكل منهما خطواته.</span><span data-l="en">Year round butchery and the Eid season are separate and each has its own steps.</span></p></div>
+    <div class="tgrid">
+      <article class="track">
+        <div class="top"><h3><span data-l="ar">طوال العام</span><span data-l="en">All year</span></h3><span class="pill on"><span data-l="ar">متاح الآن</span><span data-l="en">Open now</span></span></div>
+        <div class="body">
+          <ul><li><span data-l="ar">عجل أو خروف قائم أو مذبوح</span><span data-l="en">A calf or sheep live or butchered</span></li><li><span data-l="ar">قطعيات بأسمائها معبأة في أطباق ومغلفة</span><span data-l="en">Named cuts packed in sealed trays</span></li><li><span data-l="ar">تختار الكميات والتعبئة والسقط أو الكل صدقة</span><span data-l="en">Choose amounts packing offal or all as charity</span></li><li><span data-l="ar">استلام من المزرعة أو توصيل داخل القاهرة</span><span data-l="en">Farm pickup or delivery inside Cairo</span></li></ul>
+          <p class="note"><span data-l="ar">تتوقف الخدمة قبل عيد الأضحى بأسبوع تقريبًا.</span><span data-l="en">The service pauses about a week before Eid al Adha.</span></p>
+          <a class="btn g" href="https://wa.me/201002602285"><span data-l="ar">جهز طلبك</span><span data-l="en">Prepare your order</span></a>
+        </div>
+      </article>
+      <article class="track eid">
+        <div class="top"><h3><span data-l="ar">موسم الأضاحي</span><span data-l="en">Eid season</span></h3><span class="pill off"><span data-l="ar">يفتح قبل العيد</span><span data-l="en">Opens before Eid</span></span></div>
+        <div class="body">
+          <ul><li><span data-l="ar">عجل كامل أو سهم في مشاركة رباعية أو سباعية</span><span data-l="en">A whole calf or a share of four or seven</span></li><li><span data-l="ar">خروف أو ماعز</span><span data-l="en">A sheep or a goat</span></li><li><span data-l="ar">السعر يشمل متوسط الوزن وخدمة الجزارة</span><span data-l="en">Price includes average weight and butchery</span></li><li><span data-l="ar">الذبح داخل المزرعة أو الاستلام حيًا قبل الوقفة</span><span data-l="en">Slaughter at the farm or live pickup before Arafah</span></li><li><span data-l="ar">نرسل لك صورة أضحيتك ورقمها على واتساب بعد الوزن النهائي</span><span data-l="en">We send your animal photo and number on WhatsApp after final weighing</span></li></ul>
+          <a class="btn g" href="https://wa.me/201002602285"><span data-l="ar">نبهني عند فتح الحجز</span><span data-l="en">Notify me when booking opens</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="steps" id="steps">
+  <div class="wrap">
+    <div class="head"><h2 class="title"><span data-l="ar">كيف تحجز</span><span data-l="en">How to book</span></h2></div>
+    <div class="lane" id="lane">
+      <div class="rail"></div>
+      <div class="walker" id="walker"><svg><use href="#gi-cow"/></svg></div>
+      <div class="sgrid">
+        <div class="step"><b>1</b><h3><span data-l="ar">اختر</span><span data-l="en">Choose</span></h3><p><span data-l="ar">النوع والخدمة من المتاح.</span><span data-l="en">The animal and service.</span></p></div>
+        <div class="step"><b>2</b><h3><span data-l="ar">حدد</span><span data-l="en">Specify</span></h3><p><span data-l="ar">القطعيات والكميات والتعبئة.</span><span data-l="en">Cuts amounts and packing.</span></p></div>
+        <div class="step"><b>3</b><h3><span data-l="ar">أرسل</span><span data-l="en">Send</span></h3><p><span data-l="ar">يصلنا طلبك منظمًا على واتساب.</span><span data-l="en">Your order reaches us on WhatsApp.</span></p></div>
+        <div class="step"><b>4</b><h3><span data-l="ar">نؤكد</span><span data-l="en">Confirm</span></h3><p><span data-l="ar">نتفق معك ثم عربون خمسين في المائة بإنستاباي أو كاش.</span><span data-l="en">We agree then a fifty percent deposit by InstaPay or cash.</span></p></div>
+      </div>
+      <div class="warn"><i>!</i><span><span data-l="ar">إرسال الطلب من الموقع لا يعني تأكيد الحجز. يتم التأكيد بعد التواصل مع إدارة المزرعة والاتفاق على التفاصيل.</span><span data-l="en">Sending an order is not a final booking. We confirm after we talk and agree on the details.</span></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="avail" id="avail">
+  <div class="wrap">
+    <div class="head"><h2 class="title"><span data-l="ar">المتاح الآن</span><span data-l="en">Available now</span></h2><p class="lead"><span data-l="ar">تتحدث الأوزان والأسعار من لوحة التحكم ويختفي غير المتاح تلقائيًا.</span><span data-l="en">Weights and prices update from the control panel and sold items hide automatically.</span></p></div>
+    <div class="agrid3">
+      <article class="card"><img src="../../option-3/images/stock/px-7584786.webp" alt="عجول تسمين"><div class="c"><h3><span data-l="ar">عجول تسمين للمربين</span><span data-l="en">Fattening calves</span></h3><dl class="kv"><dt><span data-l="ar">الوزن</span><span data-l="en">Weight</span></dt><dd><span data-l="ar">متوسط 250 كجم</span><span data-l="en">Around 250 kg</span></dd><dt><span data-l="ar">السعر</span><span data-l="en">Price</span></dt><dd><span class="ph"><span data-l="ar">يضاف من لوحة التحكم</span><span data-l="en">Set in the panel</span></span></dd></dl><a class="btn y" href="https://wa.me/201002602285"><span data-l="ar">استفسر على واتساب</span><span data-l="en">Ask on WhatsApp</span></a></div></article>
+      <article class="card"><img src="../../option-3/images/stock/px-9870853.webp" alt="خراف"><div class="c"><h3><span data-l="ar">خراف برقي</span><span data-l="en">Barki sheep</span></h3><dl class="kv"><dt><span data-l="ar">الوزن</span><span data-l="en">Weight</span></dt><dd><span data-l="ar">من 45 إلى 70 كجم</span><span data-l="en">45 to 70 kg</span></dd><dt><span data-l="ar">السعر</span><span data-l="en">Price</span></dt><dd><span class="ph"><span data-l="ar">يضاف من لوحة التحكم</span><span data-l="en">Set in the panel</span></span></dd></dl><a class="btn y" href="https://wa.me/201002602285"><span data-l="ar">استفسر على واتساب</span><span data-l="en">Ask on WhatsApp</span></a></div></article>
+      <article class="card"><img src="../../option-3/images/stock/px-29831897.webp" alt="جزارة وقطعيات"><div class="c"><h3><span data-l="ar">خدمة الجزارة والقطعيات</span><span data-l="en">Butchery and cuts</span></h3><dl class="kv"><dt><span data-l="ar">الخروف</span><span data-l="en">Sheep</span></dt><dd><span data-l="ar">850 جنيهًا حاليًا</span><span data-l="en">EGP 850 now</span></dd><dt><span data-l="ar">العجل</span><span data-l="en">Calf</span></dt><dd><span data-l="ar">7500 جنيه حاليًا</span><span data-l="en">EGP 7500 now</span></dd></dl><a class="btn y" href="https://wa.me/201002602285"><span data-l="ar">جهز طلبك</span><span data-l="en">Prepare your order</span></a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="gal" id="gallery">
+  <div class="wrap">
+    <div class="head"><h2 class="title"><span data-l="ar">من داخل المزرعة</span><span data-l="en">Inside the farm</span></h2><p class="lead"><span data-l="ar">صور وفيديوهات حقيقية تضاف من لوحة التحكم.</span><span data-l="en">Real photos and videos added from the control panel.</span></p></div>
+    <div class="ggrid">
+      <div class="tall"><video data-src="../../option-3/video/herd-tall.mp4" muted loop playsinline poster="../../option-3/images/stock/px-13223620.webp"></video><span><span data-l="ar">فيديو</span><span data-l="en">Video</span></span></div>
+      <div class="wide"><img src="../../option-3/images/stock/px-12851113.webp" alt="الأغنام"></div>
+      <div><img src="../../option-3/images/stock/px-32493226.webp" alt="عجل صغير"></div>
+      <div class="tall"><video data-src="../../option-3/video/flock-tall.mp4" muted loop playsinline poster="../../option-3/images/stock/px-6807141.webp"></video><span><span data-l="ar">فيديو</span><span data-l="en">Video</span></span></div>
+      <div><img src="../../option-3/images/stock/px-2971138.webp" alt="فحص الأغنام"></div>
+      <div class="wide"><img src="../../option-3/images/stock/px-33950037.webp" alt="العجول في الحظيرة"></div>
+    </div>
+  </div>
+</section>
+
+<section class="info" id="info">
+  <div class="wrap">
+    <div class="head"><h2 class="title"><span data-l="ar">معلومة تفرق</span><span data-l="en">Good to know</span></h2><p class="lead"><span data-l="ar">سلسلة توعوية قصيرة من المزرعة للمشترين والمربين.</span><span data-l="en">A short awareness series from the farm for buyers and breeders.</span></p></div>
+    <div class="igrid">
+      <div class="ep"><div class="cover"><b><span data-l="ar">الحلقة 1</span><span data-l="en">Episode 1</span></b><span class="play"></span></div><p><span data-l="ar">عنوان الحلقة من لوحة التحكم</span><span data-l="en">Episode title from the panel</span></p></div>
+      <div class="ep"><div class="cover"><b><span data-l="ar">الحلقة 2</span><span data-l="en">Episode 2</span></b><span class="play"></span></div><p><span data-l="ar">عنوان الحلقة من لوحة التحكم</span><span data-l="en">Episode title from the panel</span></p></div>
+      <div class="ep"><div class="cover"><b><span data-l="ar">الحلقة 3</span><span data-l="en">Episode 3</span></b><span class="play"></span></div><p><span data-l="ar">عنوان الحلقة من لوحة التحكم</span><span data-l="en">Episode title from the panel</span></p></div>
+      <div class="ep"><div class="cover"><b><span data-l="ar">الحلقة 4</span><span data-l="en">Episode 4</span></b><span class="play"></span></div><p><span data-l="ar">عنوان الحلقة من لوحة التحكم</span><span data-l="en">Episode title from the panel</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tools">
+  <div class="wrap">
+    <div class="head"><h2 class="title"><span data-l="ar">أدوات تساعدك</span><span data-l="en">Helpful tools</span></h2></div>
+    <div class="tlist">
+      <a class="tool" href="../../option-3/ar/tools/picker/"><i><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></i><span><b><span data-l="ar">اختر أضحيتك</span><span data-l="en">Pick your sacrifice</span></b><small><span data-l="ar">أسئلة قليلة ترشح لك الأنسب</span><span data-l="en">A few questions suggest the best fit</span></small></span></a>
+      <a class="tool" href="../../option-3/ar/tools/calf-share/"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6 6"/></svg></i><span><b><span data-l="ar">السهم في العجل</span><span data-l="en">Your calf share</span></b><small><span data-l="ar">نصيب كل شريك في العجل</span><span data-l="en">Each partner share of the calf</span></small></span></a>
+      <a class="tool" href="../../option-3/ar/tools/reminders/"><i><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21h4"/></svg></i><span><b><span data-l="ar">تذكير المواعيد</span><span data-l="en">Date reminders</span></b><small><span data-l="ar">نذكرك بمواعيد الحجز والذبح</span><span data-l="en">We remind you of booking and slaughter dates</span></small></span></a>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="hills"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 70C300 10 520 110 820 70S1240 0 1440 50V120H0Z" fill="#084818"/></svg></div>
+  <div class="wrap fgrid">
+    <div><h2><span data-l="ar">زورونا في العبور</span><span data-l="en">Visit us in El Obour</span></h2><p><span data-l="ar">العبور جمعية أحمد عرابي خط 5 وسط</span><span data-l="en">El Obour Ahmed Orabi Association Line 5 Center</span></p><p><span data-l="ar">الزيارة بموعد مسبق من 10 صباحًا إلى 6 مساءً</span><span data-l="en">Visits by appointment from 10 am to 6 pm</span></p><div class="row"><a class="btn y" href="https://maps.app.goo.gl/YkRpPT6yse9KC1i17"><span data-l="ar">الموقع على الخريطة</span><span data-l="en">Open the map</span></a></div></div>
+    <div><p><b><span data-l="ar">واتساب الطلبات</span><span data-l="en">Orders on WhatsApp</span></b></p><p dir="ltr" style="text-align:start">0100 260 2285</p><p><b><span data-l="ar">تليفون</span><span data-l="en">Phone</span></b></p><p dir="ltr" style="text-align:start">0100 410 9043</p></div>
+    <div><p><b><span data-l="ar">الصفحات</span><span data-l="en">Pages</span></b></p><p><a href="#about"><span data-l="ar">من نحن</span><span data-l="en">About</span></a></p><p><a href="#tracks"><span data-l="ar">البيع والحجز</span><span data-l="en">Orders</span></a></p><p><a href="#info"><span data-l="ar">معلومة تفرق</span><span data-l="en">Good to know</span></a></p></div>
+  </div>
+  <div class="wrap"><small><span data-l="ar">تصميم إينوفا فيليج للمراجعة والصور والفيديو مؤقتة حتى تصل صور المزرعة الحقيقية</span><span data-l="en">Design by Innova Village for review and photos are temporary until the real farm photos arrive</span></small></div>
+</footer>
+
+<button class="mute" id="mute" type="button" aria-pressed="false"><span class="bars"><i></i><i></i><i></i></span><span id="muteT"></span></button>
+<div class="dhikr" id="dhikr" aria-hidden="true"></div>
+
+<script>
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* language */
+const L={get:()=>{try{return localStorage.getItem('baraka-lang')||'ar'}catch(e){return 'ar'}},set:v=>{try{localStorage.setItem('baraka-lang',v)}catch(e){}}};
+function setLang(l){document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';document.title=l==='ar'?'مزرعة بركة المدينة':'Baraket El Madina Farm';L.set(l);caption();muteLabel();}
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{pop();setLang(document.documentElement.lang==='ar'?'en':'ar')}));
+/* soft click sound */
+let ac;function pop(){try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.frequency.setValueAtTime(520,ac.currentTime);o.frequency.exponentialRampToValueAtTime(880,ac.currentTime+.07);g.gain.setValueAtTime(.06,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+.12);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+.13)}catch(e){}}
+document.querySelectorAll('.btn,.barn,.tool').forEach(b=>b.addEventListener('pointerdown',pop));
+/* takbir welcome */
+const tk=new Audio('../audio/takbir.mp3');tk.loop=true;tk.volume=.55;
+const W=document.getElementById('welcome'),M=document.getElementById('mute');
+function muteLabel(){const ar=document.documentElement.lang==='ar';document.getElementById('muteT').textContent=tk.paused?(ar?'تشغيل التكبيرات':'Play takbeer'):(ar?'إيقاف التكبيرات':'Stop takbeer');M.classList.toggle('on',!tk.paused);M.setAttribute('aria-pressed',!tk.paused)}
+function enter(withSound){W.classList.add('hide');M.classList.add('show');try{sessionStorage.setItem('baraka-entered','1')}catch(e){}if(withSound){tk.play().then(muteLabel).catch(muteLabel)}else muteLabel()}
+document.getElementById('wIn').onclick=()=>enter(true);document.getElementById('wOut').onclick=()=>enter(false);
+M.onclick=()=>{if(tk.paused)tk.play().then(muteLabel).catch(()=>{});else{tk.pause();muteLabel()}};
+try{if(sessionStorage.getItem('baraka-entered'))enter(false)}catch(e){}
+/* header */
+const hdr=document.getElementById('hdr');addEventListener('scroll',()=>hdr.classList.toggle('solid',scrollY>40),{passive:true});
+/* calm parallax */
+const layers=[...document.querySelectorAll('[data-depth]')];
+if(!reduce)addEventListener('scroll',()=>{const y=scrollY;if(y>innerHeight)return;layers.forEach(l=>l.style.transform=`translate3d(0,${y*+l.dataset.depth*-0.5}px,0)`)},{passive:true});
+/* hero slides */
+const S=[...document.querySelectorAll('#slides img')],D=document.getElementById('dots');let si=0;
+const caps={ar:['العجول في المزرعة','الأغنام','وقت العلف','رعاية يومية'],en:['Calves at the farm','Our sheep','Feeding time','Daily care']};
+S.forEach((_,i)=>{const b=document.createElement('b');b.onclick=()=>show(i);D.appendChild(b)});
+function caption(){document.getElementById('capT').textContent=caps[document.documentElement.lang][si]}
+function show(i){S[si].classList.remove('on');D.children[si].classList.remove('on');si=(i+S.length)%S.length;S[si].classList.add('on');D.children[si].classList.add('on');caption()}
+show(0);if(!reduce)setInterval(()=>show(si+1),5000);
+/* barns */
+document.querySelectorAll('.barn').forEach(b=>{const t=()=>b.classList.toggle('open');b.addEventListener('click',e=>{if(e.target.closest('a'))return;t()});b.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})});
+/* booking road */
+const lane=document.getElementById('lane'),walker=document.getElementById('walker'),steps=[...document.querySelectorAll('.step')];
+function road(){const r=lane.getBoundingClientRect();const p=Math.min(1,Math.max(0,(innerHeight*.8-r.top)/(r.height+innerHeight*.3)));const pos=`calc(${p*100}% - ${p*78}px)`;if(document.documentElement.dir==='rtl'){walker.style.right=pos;walker.style.left='auto'}else{walker.style.left=pos;walker.style.right='auto'}steps.forEach((s,i)=>s.classList.toggle('lit',p>=(i+.5)/steps.length))}
+addEventListener('scroll',road,{passive:true});road();
+/* gallery videos */
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{threshold:.3});
+document.querySelectorAll('video[data-src]').forEach(v=>io.observe(v));
+/* gentle dhikr */
+const dz={ar:['سبحان الله','الحمد لله','الله أكبر','لا إله إلا الله'],en:['SubhanAllah','Alhamdulillah','Allahu Akbar','La ilaha illallah']};let di=0;const dh=document.getElementById('dhikr');
+if(!reduce)setInterval(()=>{dh.textContent=dz[document.documentElement.lang][di++%4];dh.classList.add('on');setTimeout(()=>dh.classList.remove('on'),3500)},14000);
+setLang(L.get());
+</script>
+</body>
+</html>
