@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" role="img" aria-label="مجسم مصغر للمزرعة فيه حظيرة وأشجار وأبقار وخراف وبالات قش">
+<defs>
+<linearGradient id="sh" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F4F2EA"/><stop offset="1" stop-color="#D9D8CC"/></linearGradient>
+</defs>
+<ellipse cx="500" cy="455" rx="440" ry="14" fill="#7E8C74" opacity=".55"/>
+<path d="M90 390h820v40H90z" fill="url(#sh)"/>
+<path d="M90 380h820v12H90z" fill="#6FA04E"/>
+<path d="M120 380c40-30 90-40 150-34s100 30 170 30 120-40 200-44 140 20 240 48z" fill="#84B35C"/>
+<path d="M150 300l40-160 40 160z" fill="#E9E8DF"/><path d="M190 140l40 160h-40z" fill="#CFCFC4"/>
+<path d="M245 312l26-110 26 110z" fill="#E9E8DF"/>
+<g fill="#1F6B3A"><path d="M120 380l22-70 22 70z"/><path d="M150 380l18-56 18 56z"/><path d="M175 380l26-84 26 84z"/><path d="M220 380l20-62 20 62z"/><path d="M820 380l22-74 22 74z"/><path d="M850 380l18-58 18 58z"/><path d="M790 380l16-50 16 50z"/></g>
+<g fill="#0F4E21"><path d="M200 380l14-44 14 44z"/><path d="M868 380l14-46 14 46z"/></g>
+<rect x="430" y="300" width="150" height="80" fill="#F4F2EA"/>
+<path d="M420 302l85-60 85 60z" fill="#0F4E21"/>
+<rect x="485" y="330" width="40" height="50" fill="#127557"/>
+<path d="M485 330l40 50M525 330l-40 50" stroke="#F4F2EA" stroke-width="3"/>
+<rect x="445" y="318" width="24" height="18" fill="#127557"/><rect x="541" y="318" width="24" height="18" fill="#127557"/>
+<rect x="590" y="330" width="34" height="50" fill="#E3E2D6"/><path d="M584 332l23-18 23 18z" fill="#127557"/>
+<g fill="#FAEA62" stroke="#D6C343" stroke-width="2"><rect x="640" y="356" width="38" height="24" rx="8"/><rect x="682" y="356" width="38" height="24" rx="8"/><rect x="660" y="334" width="38" height="24" rx="8"/></g>
+<g stroke="#9A7B55" stroke-width="3"><path d="M260 368h150M260 356h150"/><path d="M270 350v30M300 350v30M330 350v30M360 350v30M390 350v30"/></g>
+<g><ellipse cx="320" cy="372" rx="26" ry="12" fill="#DED5C9"/><rect x="300" y="372" width="5" height="12" fill="#8E857B"/><rect x="333" y="372" width="5" height="12" fill="#8E857B"/><circle cx="296" cy="364" r="9" fill="#DED5C9"/><path d="M290 357l-6-5M300 356l5-6" stroke="#8E857B" stroke-width="2"/></g>
+<g><ellipse cx="750" cy="372" rx="28" ry="13" fill="#DED5C9"/><rect x="730" y="372" width="5" height="12" fill="#8E857B"/><rect x="764" y="372" width="5" height="12" fill="#8E857B"/><circle cx="780" cy="364" r="9" fill="#DED5C9"/><path d="M776 357l-5-6M786 357l6-5" stroke="#8E857B" stroke-width="2"/></g>
+<g fill="#F7F6F0"><circle cx="560" cy="376" r="8"/><circle cx="570" cy="372" r="8"/><circle cx="580" cy="377" r="7"/><circle cx="410" cy="378" r="7"/><circle cx="419" cy="374" r="7"/></g>
+<path d="M330 230c80-60 200-80 300-30s170 40 240-10" fill="none" stroke="#F4F2EA" stroke-width="2" opacity=".7"/>
+<path d="M350 250c80-50 190-60 290-20" fill="none" stroke="#2E8A5A" stroke-width="5" opacity=".5"/>
+<rect x="800" y="210" width="26" height="170" fill="#E9E8DF"/><rect x="830" y="250" width="22" height="130" fill="#DADACF"/><rect x="856" y="280" width="18" height="100" fill="#E9E8DF"/>
+</svg>
